@@ -1,0 +1,68 @@
+{
+ "environment": {
+  "time_utc": "2026-11-08T18:30:51Z",
+  "git_revision": "1e94717c60af257e6cf7b279f50967782a4eeb48",
+  "git_dirty": false,
+  "cpu": "Intel(R) Xeon(R) Gold 6418H",
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "loadavg": [
+   22.72900390625,
+   13.16943359375,
+   8.7421875
+  ],
+  "argv": [
+   "experiments/population/codebooks_dimension_specific.py"
+  ]
+ },
+ "csv": "codebooks_dimension_specific.csv",
+ "columns": [
+  "source",
+  "bits",
+  "p",
+  "D",
+  "codebook",
+  "replicate",
+  "mse"
+ ],
+ "experiment": "codebooks_dimension_specific",
+ "protocol": {
+  "source": "sphere_D200",
+  "holdout": "replicates of codebooks_holdout.csv (same seed streams)",
+  "codebooks_json_revision": "1e94717c60af257e6cf7b279f50967782a4eeb48"
+ },
+ "params": {
+  "c16_dspec": {
+   "rho": 1.6979036386415765,
+   "gamma": 1.2079369812381922
+  },
+  "c16_2d_dspec": {
+   "family_params": [
+    0.954932141271873,
+    1.9940501805374657,
+    -0.891395709379512,
+    1.4406452747301493,
+    1.178056701484698
+   ],
+   "alignment_to_c16_2d": {
+    "Q": [
+     [
+      1.0,
+      -1.7352873017706763e-18
+     ],
+     [
+      1.7352873017706763e-18,
+      1.0
+     ]
+    ],
+    "scale": 0.9969052433792631,
+    "rel_frobenius_error": 0.0011795575529948042,
+    "rms_codeword_error": 0.0018136970842375986,
+    "max_codeword_error": 0.0027560064774152793,
+    "starts": 256,
+    "seed": 1
+   }
+  }
+ }
+}

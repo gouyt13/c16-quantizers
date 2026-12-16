@@ -1,0 +1,77 @@
+{
+ "rows": [
+  {
+   "family": "c16",
+   "a": 1.69785,
+   "b": 1.7083841254823229,
+   "mc_mean": 0.34158093352158125,
+   "mc_stderr": 2.8293904292333958e-05,
+   "n_per_rep": 4194304,
+   "reps": 16
+  },
+  {
+   "family": "aligned",
+   "a": 1.96879,
+   "b": 1.48814,
+   "mc_mean": 0.4076843334004006,
+   "mc_stderr": 3.647819083796476e-05,
+   "n_per_rep": 4194304,
+   "reps": 16
+  },
+  {
+   "family": "aligned",
+   "a": 1.7,
+   "b": 1.71,
+   "mc_mean": 0.41033896482748444,
+   "mc_stderr": 3.875810433016748e-05,
+   "n_per_rep": 4194304,
+   "reps": 16
+  },
+  {
+   "family": "c16",
+   "a": 1.2,
+   "b": 2.5,
+   "mc_mean": 0.38353342050478034,
+   "mc_stderr": 3.4301148575745615e-05,
+   "n_per_rep": 4194304,
+   "reps": 16
+  },
+  {
+   "family": "aligned",
+   "a": 0.6,
+   "b": 2.9,
+   "mc_mean": 0.5176343457051955,
+   "mc_stderr": 4.173993282263827e-05,
+   "n_per_rep": 4194304,
+   "reps": 16
+  }
+ ],
+ "seed": 20261107,
+ "environment": {
+  "float_mode": {
+   "subnormals_preserved": true,
+   "round_to_nearest_even": true
+  },
+  "utc": "2026-12-07T16:51:15+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "cpu_affinity": [
+   24
+  ],
+  "loadavg": [
+   19.96484375,
+   23.5126953125,
+   24.32080078125
+  ],
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "git_revision": "b384fbf2b74e0aeb7e76388d5557c194a4fac21f",
+  "git_dirty": false,
+  "argv": [
+   "mc_check.py",
+   "--out",
+   "../../results/certified/certified_mc_check.json"
+  ]
+ },
+ "note": "Monte Carlo with explicit nearest-codeword search; compare with certified enclosures."
+}

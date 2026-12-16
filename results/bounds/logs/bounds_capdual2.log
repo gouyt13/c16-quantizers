@@ -1,0 +1,7 @@
+beta 50: smoothed -0.211358  exact dual bound 0.312551
+beta 300: smoothed 0.255026  exact dual bound 0.331820
+beta 2000: smoothed 0.324695  exact dual bound 0.334391
+beta 10000: smoothed 0.333076  exact dual bound 0.334697
+beta 50000: smoothed 0.334495  exact dual bound 0.334755
+groups (m, lo, hi, argsup a, sup H): [(16.0, 0.0, 6.0, 1.7156, 0.038847)]
+FINAL dual lower bound (per-dim, numerically evaluated): 0.334755

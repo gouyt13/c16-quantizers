@@ -1,0 +1,25 @@
+{
+"c16_4d": {"p": 4, "K": 16, "knots_file": "results/bounds/bounds_cap_dual_lambda.txt", "knot_spacing": "3/20", "knots": 61, "lambda_max_upper": 29.366176204199423, "mean_lambda": [1.9601156988056818, 1.960115698805682], "float_sup_W": 0.038811951195606306, "float_argsup": 1.71576, "sup_W_certified_upper": 0.038821951195606316, "T": 13, "tail_upper": 2.8941193668651914e-10, "intervals_accepted": 3148, "evaluations": 6036, "min_interval_width": 2.4414062500000001e-05, "least_slack": [1.7137695312500001, 1.713818359375, 8.9134798378470422e-10], "lower_bound_total": 1.3389644796759808, "lower_bound_per_dim": 0.33474111991899519, "ok": true, "seconds": 30.829},
+"c16_2d": {"p": 2, "K": 16, "knots_file": "results/bounds/bounds_cap_dual_lambda_2d.txt", "knot_spacing": "1/10", "knots": 81, "lambda_max_upper": 36.350000024655515, "mean_lambda": [0.3990914949493386, 0.39909149494933865], "float_sup_W": 0.011647279935191759, "float_argsup": 1.8825799999999999, "sup_W_certified_upper": 0.01165727993519176, "T": 12, "tail_upper": 6.5892747130689134e-07, "intervals_accepted": 19588, "evaluations": 38936, "min_interval_width": 4.8828125000000003e-05, "least_slack": [1.8326171874999999, 1.83271484375, 5.7438945778461423e-09], "lower_bound_total": 0.21257501598627046, "lower_bound_per_dim": 0.10628750799313523, "ok": true, "seconds": 332.610},
+"arb_precision_bits": 96,
+"all_checks_pass": true,
+"seconds": 363.439,
+"environment": {
+  "utc": "2026-12-07T18:49:18+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64",
+  "cpu_affinity": [46],
+  "loadavg": [2.58, 2.71, 2.50],
+  "flint": "3.5.0",
+  "flint_headers": "3.5.0",
+  "gmp": "6.3.0",
+  "mpfr": "4.2.2",
+  "compiler": "16.2.0",
+  "git_revision": "3ab968d260df6087d4b2dcacd3b6516c531a0c82",
+  "git_dirty": false,
+  "argv": ["../../build/certified/cap_dual_certified", "c16_4d", "c16_2d", "--root", "../..", "--prec", "96", "--out", "../../results/certified/certified_cap_dual.json"],
+  "arb_precision_bits": 96,
+  "threads": 1,
+  "wall_seconds": 363.439,
+  "cpu_seconds": 363.421
+}
+}

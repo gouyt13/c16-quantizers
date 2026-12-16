@@ -1,0 +1,26 @@
+{
+"simplex16_R16": {"name": "simplex16_R16", "dimension": 16, "codewords": 16, "radius": [1.8239080679591546, 1.8239080679591548], "radius_ball": "[1.82390806795915474582484105623 +/- 3.48e-30]", "facet_moments": {"M0": [0.010406204079550984, 0.010406204079550986], "a1": [0.01422307229953531, 0.014223072299535311], "b1": [-0.0020318674713621873, -0.0020318674713621868], "a2": [0.02129821336448055, 0.021298213364480553], "c2": [-0.0022993016178150085, -0.002299301617815008], "d2": [0.008106902461735975, 0.0081069024617359767], "e2": [0.00053060806564961727, 0.00053060806564961737]}, "rotation_rank": 120, "complement_dimension": 136, "positive_definite_on_complement": true, "cholesky_pivots_lower_min": 0.041521896631782906, "gram_positive_definite": true, "gram_pivots_lower_min": 0.99999999999999256, "hessian_entry_radius_max": 2.0757339893668681e-32, "float_min_eigenvalue_on_complement": 0.039680992919783678, "float_min_eigenvalue_over_2m": 0.31744794335826942, "float_HR_residual": 8.1216275343092002e-34, "float_symmetry_defect": 0, "seconds": 1.192, "ok": true},
+"cross8_R8": {"name": "cross8_R8", "dimension": 8, "codewords": 16, "radius": [1.7833670778813631, 1.7833670778813633], "radius_ball": "[1.78336707788136324513216197619 +/- 2.34e-30]", "facet_moments": {"M0": [0.011259204947453123, 0.011259204947453125], "a1": [0.015514893799603434, 0.015514893799603436], "a2": [0.023170825405387833, 0.023170825405387837], "d2": [0.0054121306368993651, 0.005412130636899366]}, "rotation_rank": 28, "complement_dimension": 100, "positive_definite_on_complement": true, "cholesky_pivots_lower_min": 0.031121215265563097, "gram_positive_definite": true, "gram_pivots_lower_min": 0.99999999999999978, "hessian_entry_radius_max": 2.9345316193430134e-34, "float_min_eigenvalue_on_complement": 0.028165359003347733, "float_min_eigenvalue_over_2m": 0.22532287202678186, "float_HR_residual": 1.7632415262334313e-38, "float_symmetry_defect": 0, "seconds": 0.278, "ok": true},
+"statement": "If ok: at its centroid radius, the code (regular simplex of 16 points in R^16; cross-polytope of 16 points in R^8) has a Hessian of the Gaussian distortion that is positive semidefinite with kernel equal to the rotation directions, so it is a strict local minimizer modulo rotations. The simplex result in R^16 implies the one in R^15.",
+"arb_precision_bits": 128,
+"all_checks_pass": true,
+"seconds": 1.471,
+"environment": {
+  "utc": "2026-12-07T14:05:51+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64",
+  "cpu_affinity": [46],
+  "loadavg": [18.17, 17.02, 18.11],
+  "flint": "3.5.0",
+  "flint_headers": "3.5.0",
+  "gmp": "6.3.0",
+  "mpfr": "4.2.2",
+  "compiler": "16.2.0",
+  "git_revision": "b384fbf2b74e0aeb7e76388d5557c194a4fac21f",
+  "git_dirty": false,
+  "argv": ["../../build/certified/k16_hessian_certified", "--prec", "128", "--out", "../../results/certified/certified_k16_hessian.json"],
+  "arb_precision_bits": 128,
+  "threads": 1,
+  "wall_seconds": 1.471,
+  "cpu_seconds": 1.475
+}
+}

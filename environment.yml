@@ -1,0 +1,11 @@
+name: c16
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.16
+  - numpy=2.5.4
+  - scipy=1.18.1
+  - matplotlib=3.11.2
+  - pytest=9.2.0
+  - libflint=3.5.0      # Arb (FLINT) in C: the validated computations (experiments/certified/c)
+  - gcc_impl_linux-64=16.2.0   # C compiler of experiments/certified/c (x86_64-conda-linux-gnu-gcc; its Makefile prefers it)

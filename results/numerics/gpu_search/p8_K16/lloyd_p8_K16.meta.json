@@ -1,0 +1,29 @@
+{
+ "argv": [
+  "lloyd_gpu.py",
+  "--p",
+  "8",
+  "--K",
+  "16",
+  "--restarts",
+  "256",
+  "--batch",
+  "32",
+  "--n-train",
+  "16777216",
+  "--keep",
+  "16",
+  "--iters",
+  "1000",
+  "--out",
+  "results/numerics/gpu_search/p8_K16"
+ ],
+ "utc": "2026-11-13T21:49:29+00:00",
+ "python": "3.12.15",
+ "torch": "2.14.0+cu130",
+ "gpu": "NVIDIA RTX A5000",
+ "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+ "git_revision": "66787bddb81b9e11ecf22c5fefca11e5571b53a0",
+ "git_dirty": false,
+ "protocol": "k-means++ starts on a subsample; batched Lloyd on fixed float32 Gaussian training samples; best codebooks re-evaluated on fresh samples; Monte Carlo, not certified"
+}

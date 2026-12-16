@@ -1,0 +1,2 @@
+round 0: 60 s, 69966684 angle steps, passed leaves that fail 0, smallest slack 1.978e-06
+T1S2: root 1, tiling 1, leaves 265320 (P 246524, O 18796, I 0), bad O 0, bad I 0, corners 544464, failing 0, slack 1.978e-06, 60 s: all checks pass

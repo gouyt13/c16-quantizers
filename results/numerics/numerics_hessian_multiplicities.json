@@ -1,0 +1,41 @@
+{
+ "group_order": 72,
+ "rotation_directions_invariant_residual": 1.8647504336425518e-16,
+ "seed": 20261125,
+ "trials": [
+  {
+   "eigenvalues": 58,
+   "clusters": 18,
+   "multiplicities": {
+    "1": 4,
+    "2": 1,
+    "4": 13
+   },
+   "least_gap_between_clusters": 0.023583098733976793,
+   "largest_spread_in_a_cluster": 3.9968028886505635e-15
+  },
+  {
+   "eigenvalues": 58,
+   "clusters": 18,
+   "multiplicities": {
+    "1": 4,
+    "2": 1,
+    "4": 13
+   },
+   "least_gap_between_clusters": 0.01234558446104872,
+   "largest_spread_in_a_cluster": 1.1102230246251565e-14
+  },
+  {
+   "eigenvalues": 58,
+   "clusters": 18,
+   "multiplicities": {
+    "1": 4,
+    "2": 1,
+    "4": 13
+   },
+   "least_gap_between_clusters": 0.010532906094799621,
+   "largest_spread_in_a_cluster": 6.217248937900877e-15
+  }
+ ],
+ "note": "Floating point. Random symmetric matrices averaged over G, restricted to the complement of the rotation directions."
+}

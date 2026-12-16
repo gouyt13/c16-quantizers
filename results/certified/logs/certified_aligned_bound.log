@@ -1,0 +1,4 @@
+round 1: 256 boxes in 377s; next 944; {'value': 20}
+round 2: 944 boxes in 1379s; next 1836; {'value': 505}
+round 3: 1836 boxes in 2516s; next 0; {'value': 2341}
+done 2341 boxes; complete True min lower 0.34204041545804609

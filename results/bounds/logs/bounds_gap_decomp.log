@@ -1,0 +1,5 @@
+angular weight total 0.9999999999999998
+exact D (this rule) = 0.341564
+cap bound with actual per-shell areas = 0.335624
+cap bound with optimized areas at C16 norms = 0.335585
+RESULT {"distortion_this_rule": 0.34156356373735, "cap_bound_actual_areas": 0.3356240162005681, "cap_bound_optimized_areas": 0.33558486100554324}

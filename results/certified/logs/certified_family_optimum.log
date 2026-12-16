@@ -1,0 +1,10 @@
+p0 D 0.34156354508467576 +/- 2.0656e-12 (410.8 s)
+    second (1, 0): 39750 boxes, 206.1 s
+    second (0, 1): 53226 boxes, 434.6 s
+    second (1, 1): 53260 boxes, 446.8 s
+small unique
+    second (1, 0): 39749 boxes, 232.9 s
+    second (0, 1): 53223 boxes, 480.7 s
+    second (1, 1): 53259 boxes, 479.9 s
+refined unique
+PD 1 det_lo 0.0407318; small 1 refined 1; 3127.3 s

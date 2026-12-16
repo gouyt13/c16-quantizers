@@ -1,0 +1,101 @@
+{
+ "environment": {
+  "float_mode": {
+   "subnormals_preserved": true,
+   "round_to_nearest_even": true
+  },
+  "utc": "2026-11-14T12:43:46+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "cpu_affinity": [
+   44
+  ],
+  "loadavg": [
+   14.83349609375,
+   11.10205078125,
+   9.06982421875
+  ],
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "git_revision": "63eb3f0113fd9dcb6234eaef49cd76ada6fb2b86",
+  "git_dirty": false,
+  "argv": [
+   "experiments/numerics/k16_family/dual_bound.py",
+   "--p",
+   "16",
+   "--rmax",
+   "10",
+   "--out",
+   "<local path>"
+  ]
+ },
+ "experiment": "k16_family_dual_bound",
+ "note": "floating point, not certified",
+ "p": 16,
+ "K": 16,
+ "rmax": 10.0,
+ "knot_spacing": 0.1,
+ "radial_panels": 1500,
+ "norm_grid": [
+  0.0,
+  7.0,
+  0.005
+ ],
+ "optimization": {
+  "radial_panels": 200,
+  "norm_grid": [
+   0.0,
+   4.0,
+   0.01
+  ]
+ },
+ "annealing": [
+  {
+   "beta": 300.0,
+   "iterations": 3000,
+   "smoothed_per_dim": 0.76330733998081,
+   "bound_per_dim": 0.7762718238424354
+  },
+  {
+   "beta": 3000.0,
+   "iterations": 830,
+   "smoothed_per_dim": 0.7753770778042972,
+   "bound_per_dim": 0.776288384757634
+  },
+  {
+   "beta": 30000.0,
+   "iterations": 138,
+   "smoothed_per_dim": 0.7762358025274263,
+   "bound_per_dim": 0.7762885435764036
+  },
+  {
+   "beta": 300000.0,
+   "iterations": 56,
+   "smoothed_per_dim": 0.7762871073181915,
+   "bound_per_dim": 0.7762885451648355
+  },
+  {
+   "beta": 3000000.0,
+   "iterations": 73,
+   "smoothed_per_dim": 0.7762887762524187,
+   "bound_per_dim": 0.7762884521359754
+  }
+ ],
+ "mean_lambda": 13.81449024555316,
+ "sup_W": 0.08711709518223697,
+ "argsup": 1.8919275046049493,
+ "W_at_tmax": 0.0002165323954556449,
+ "local_maxima": [
+  [
+   1.89,
+   0.08711693071383139
+  ]
+ ],
+ "bound_total": 12.420616722637368,
+ "bound_per_dim": 0.7762885451648355,
+ "mc_W_at_argsup": [
+  0.08728221909498282,
+  0.00011013030719541568
+ ],
+ "knots_file": "dual_p16_K16_lambda.txt"
+}

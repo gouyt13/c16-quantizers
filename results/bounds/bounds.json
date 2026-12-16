@@ -1,0 +1,127 @@
+{
+ "environment": {
+  "time_utc": "2026-12-07T13:37:41Z",
+  "git_revision": "b384fbf2b74e0aeb7e76388d5557c194a4fac21f",
+  "git_dirty": false,
+  "cpu": "Intel(R) Xeon(R) Gold 6418H",
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "loadavg": [
+   18.861328125,
+   20.90869140625,
+   12.83544921875
+  ],
+  "argv": [
+   "experiments/bounds/run.py"
+  ]
+ },
+ "experiment": "bounds",
+ "commands": {
+  "capdual2": {
+   "command": [
+    "capdual2.py",
+    "80",
+    "16:0:6"
+   ]
+  },
+  "capdual3": {
+   "command": [
+    "capdual3.py",
+    "61",
+    "250",
+    "build/bounds/capdual2_lam_16-0-6.npy",
+    "0.01",
+    "16:0:3.5"
+   ]
+  },
+  "capdual_check": {
+   "command": [
+    "capdual_check.py",
+    "build/bounds/capdual3_theta_16-0-3.5.npy",
+    "16",
+    "3000"
+   ]
+  },
+  "gap_decomp": {
+   "command": [
+    "gap_decomp.py"
+   ]
+  },
+  "pp_grid": {
+   "command": [
+    "pp_grid.py",
+    "data/pages_printems/16_4_nopti",
+    "build/bounds/pp_align.json"
+   ]
+  },
+  "paired_mc": {
+   "command": [
+    "paired_mc.py",
+    "data/pages_printems/16_4_nopti",
+    "build/bounds/pp_align.json",
+    "16",
+    "24",
+    "20261107"
+   ]
+  }
+ },
+ "results": {
+  "capdual2": {},
+  "capdual3": {
+   "dual_lower_bound": 0.3347810575747868,
+   "knots_file": "build/bounds/capdual3_theta_16-0-3.5.npy"
+  },
+  "capdual_check": {
+   "sup_H": 0.03881195020581163,
+   "argsup_norm": 1.7157791875468318,
+   "dual_lower_bound": 0.33478112793295833
+  },
+  "gap_decomp": {
+   "distortion_this_rule": 0.34156356373735,
+   "cap_bound_actual_areas": 0.3356240162005681,
+   "cap_bound_optimized_areas": 0.33558486100554324
+  },
+  "pp_grid": {
+   "scale": 0.9998832167853,
+   "rel_frobenius_error": 0.008019134981370328,
+   "rms_codeword_error": 0.013230962340808594,
+   "max_codeword_error": 0.020270732044569313,
+   "starts": 256,
+   "seed": 1,
+   "stated_distortion_per_dim": 0.3415771381193372,
+   "norms_sorted": [
+    0.005605635360372844,
+    1.6937201484323734,
+    1.6975573134593123,
+    1.697788276871996,
+    1.6982615188103003,
+    1.6988503073020518,
+    1.69934462609547,
+    1.701350907946283,
+    1.7056667239041772,
+    1.706387963765153,
+    1.706588533990708,
+    1.7078352644131456,
+    1.7112600342225466,
+    1.711758557670694,
+    1.711966473439911,
+    1.712005348486679
+   ]
+  },
+  "paired_mc": {
+   "grid": {
+    "mean": 0.3415424408150834,
+    "half_width95": 2.839978615819809e-05
+   },
+   "C16": {
+    "mean": 0.34153748551927937,
+    "half_width95": 2.8496205282212337e-05
+   },
+   "grid_minus_C16": {
+    "mean": 4.95529580401069e-06,
+    "half_width95": 5.173657513250427e-07
+   }
+  }
+ }
+}

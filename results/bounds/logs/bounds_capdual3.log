@@ -1,0 +1,6 @@
+beta 3000: smoothed 0.330173  exact dual 0.334510
+beta 30000: smoothed 0.334475  exact dual 0.334755
+beta 300000: smoothed 0.334768  exact dual 0.334781
+  group (16.0, [(0.0, 3.5)], 1.7158, 0.0388118, [(np.float64(0.3), np.float64(0.0388)), (np.float64(1.72), np.float64(0.038812))])
+FINAL dual lower bound (per-dim, numerically evaluated, fine radial rule): 0.334781
+RESULT {"dual_lower_bound": 0.3347810575747868, "knots_file": "build/bounds/capdual3_theta_16-0-3.5.npy"}

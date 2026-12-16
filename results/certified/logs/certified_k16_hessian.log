@@ -1,0 +1,3 @@
+simplex16_R16: radius 1.8239080679591547 +/- 1.1623e-35, PD 1 (min pivot 0.0415219), Gram PD 1, 1.2 s
+cross8_R8: radius 1.7833670778813632 +/- 7.1465e-35, PD 1 (min pivot 0.0311212), Gram PD 1, 0.3 s
+ALL OK

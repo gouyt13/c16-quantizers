@@ -1,0 +1,31 @@
+{
+"statement": "If all_checks_pass: every member of T5 in the symmetry-reduced region and in the window has distortion above U.",
+"family": "T5", "U": "67249/625000", "lattice_bits": 40,
+"root_box_is_window": true, "leaves_tile_root": true,
+"leaves": {"total": 367969, "passed": 299868, "outside": 68101, "inner": 0},
+"outside_leaves_not_shown_outside": 0, "inner_leaves_not_in_B0": 0,
+"corners": 640344, "corners_not_exact_doubles": 0, "angle_steps": 49173402, "rounds": 1,
+"passed_leaves_that_fail": 0, "smallest_slack": 2.1832277278362329e-06,
+"plan_file": "../../build/certified/planar_plans/plan_outer_T5.txt", "plan_sha256": "f3561e7c5c1664a45dff84a13d256343639391d8f90bfe08d1c131facbd34fa8",
+"all_checks_pass": true,
+"arb_precision_bits": 64,
+"seconds": 55.933,
+"environment": {
+  "utc": "2026-12-07T16:20:07+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64",
+  "cpu_affinity": [24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47],
+  "loadavg": [18.04, 20.46, 23.27],
+  "flint": "3.5.0",
+  "flint_headers": "3.5.0",
+  "gmp": "6.3.0",
+  "mpfr": "4.2.2",
+  "compiler": "16.2.0",
+  "git_revision": "b384fbf2b74e0aeb7e76388d5557c194a4fac21f",
+  "git_dirty": false,
+  "argv": ["../../build/certified/planar_cover", "../../build/certified/planar_plans/plan_outer_T5.txt", "--threads", "24", "--out", "../../results/certified/certified_planar_cover_T5.json"],
+  "arb_precision_bits": 64,
+  "threads": 24,
+  "wall_seconds": 55.933,
+  "cpu_seconds": 1294.955
+}
+}

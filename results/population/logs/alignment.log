@@ -1,0 +1,4 @@
+rslm1 {'scale': 1.0002070653610173, 'rel_frobenius_error': 0.011082498539548744, 'rms_codeword_error': 0.018291736611330274, 'max_codeword_error': 0.02982570726761275, 'starts': 1024, 'seed': 20261106}
+wrote results/population/alignment_rslm1.json
+rslm2 {'scale': 0.9989764274109795, 'rel_frobenius_error': 0.0556454450204074, 'rms_codeword_error': 0.08587163228596394, 'max_codeword_error': 0.1327058782108778, 'starts': 1024, 'seed': 20261106}
+wrote results/population/alignment_rslm2.json

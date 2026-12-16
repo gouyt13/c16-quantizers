@@ -1,0 +1,4 @@
+grid: mean 3.415424408e-01  95% half-width 2.840e-05
+C16: mean 3.415374855e-01  95% half-width 2.850e-05
+grid-C16: mean 4.955295804e-06  95% half-width 5.174e-07
+RESULT {"grid": {"mean": 0.3415424408150834, "half_width95": 2.839978615819809e-05}, "C16": {"mean": 0.34153748551927937, "half_width95": 2.8496205282212337e-05}, "grid_minus_C16": {"mean": 4.95529580401069e-06, "half_width95": 5.173657513250427e-07}}

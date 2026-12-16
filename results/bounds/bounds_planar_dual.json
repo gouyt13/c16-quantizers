@@ -1,0 +1,103 @@
+{
+ "environment": {
+  "time_utc": "2026-12-07T13:51:17Z",
+  "git_revision": "b384fbf2b74e0aeb7e76388d5557c194a4fac21f",
+  "git_dirty": false,
+  "cpu": "Intel(R) Xeon(R) Gold 6418H",
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "loadavg": [
+   30.0693359375,
+   29.76708984375,
+   23.0625
+  ],
+  "argv": [
+   "experiments/bounds/capdual_planar.py"
+  ]
+ },
+ "experiment": "bounds_planar_dual",
+ "K": 16,
+ "dimension": 2,
+ "knots": 81,
+ "rmax": 8.0,
+ "radial_panels": 400,
+ "norm_grid": [
+  0.0,
+  4.0,
+  0.005
+ ],
+ "annealing": [
+  {
+   "beta": 300.0,
+   "smoothed": -0.05844910942575124,
+   "dual_lower_bound": 0.10025591920781764
+  },
+  {
+   "beta": 3000.0,
+   "smoothed": 0.0914506038187908,
+   "dual_lower_bound": 0.1050773911992976
+  },
+  {
+   "beta": 30000.0,
+   "smoothed": 0.10506033909943055,
+   "dual_lower_bound": 0.10618837876273876
+  },
+  {
+   "beta": 300000.0,
+   "smoothed": 0.10625242390991699,
+   "dual_lower_bound": 0.10634734065190496
+  },
+  {
+   "beta": 3000000.0,
+   "smoothed": 0.10635941293053128,
+   "dual_lower_bound": 0.10636602622911959
+  }
+ ],
+ "sup_H": 0.011647465155664938,
+ "argsup_norm": 1.9708748024650313,
+ "local_maxima_of_H": [
+  [
+   0.005,
+   0.0116467
+  ],
+  [
+   0.11,
+   0.011647
+  ],
+  [
+   0.385,
+   0.011646
+  ],
+  [
+   0.89,
+   0.0116471
+  ],
+  [
+   1.0,
+   0.0116467
+  ],
+  [
+   1.06,
+   0.0116466
+  ],
+  [
+   1.22,
+   0.0116453
+  ],
+  [
+   1.295,
+   0.0116465
+  ],
+  [
+   1.885,
+   0.0116473
+  ],
+  [
+   1.97,
+   0.0116475
+  ]
+ ],
+ "dual_lower_bound_per_dim": 0.10636602622911959,
+ "knots_file": "bounds_cap_dual_lambda_2d.txt"
+}

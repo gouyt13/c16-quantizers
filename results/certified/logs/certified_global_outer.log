@@ -1,0 +1,25 @@
+plan: 435 boxes, 16 inner, 551 vertices to certify
+vertices 25/551  elapsed 375s  eta 7898s
+vertices 50/551  elapsed 550s  eta 5515s
+vertices 75/551  elapsed 721s  eta 4579s
+vertices 100/551  elapsed 885s  eta 3991s
+vertices 125/551  elapsed 1042s  eta 3552s
+vertices 150/551  elapsed 1190s  eta 3182s
+vertices 175/551  elapsed 1334s  eta 2866s
+vertices 200/551  elapsed 1469s  eta 2578s
+vertices 225/551  elapsed 1602s  eta 2321s
+vertices 250/551  elapsed 1731s  eta 2084s
+vertices 275/551  elapsed 1858s  eta 1864s
+vertices 300/551  elapsed 1980s  eta 1656s
+vertices 325/551  elapsed 2101s  eta 1461s
+vertices 350/551  elapsed 2217s  eta 1273s
+vertices 375/551  elapsed 2333s  eta 1095s
+vertices 400/551  elapsed 2455s  eta 927s
+vertices 425/551  elapsed 2619s  eta 776s
+vertices 450/551  elapsed 2764s  eta 620s
+vertices 475/551  elapsed 2888s  eta 462s
+vertices 500/551  elapsed 3042s  eta 310s
+vertices 525/551  elapsed 3178s  eta 157s
+vertices 550/551  elapsed 3301s  eta 6s
+vertices 551/551  elapsed 3327s  eta 0s
+outer: complete True recheck True boxes 435 inner 16 vertices 551 min margin 2.7142233460786258e-09

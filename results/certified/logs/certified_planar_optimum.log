@@ -1,0 +1,5 @@
+Krawczyk True
+refined True
+Hessian PD on the box True
+D(v) = 0.107598302737968577 +/- 4.5500e-14
+gap <= 2.218e-14; rounds 1 vin 1 thm_ok 1 pd 1 finite 1; 1.0 s

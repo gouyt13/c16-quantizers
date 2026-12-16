@@ -1,0 +1,49 @@
+{
+ "environment": {
+  "time_utc": "2026-11-08T17:21:23Z",
+  "git_revision": "1e94717c60af257e6cf7b279f50967782a4eeb48",
+  "git_dirty": false,
+  "cpu": "Intel(R) Xeon(R) Gold 6418H",
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "loadavg": [
+   28.9208984375,
+   23.79150390625,
+   25.28662109375
+  ],
+  "argv": [
+   "experiments/population/codebooks.py",
+   "--dim",
+   "200"
+  ]
+ },
+ "csv": "codebooks_holdout.csv",
+ "columns": [
+  "source",
+  "bits",
+  "p",
+  "D",
+  "codebook",
+  "replicate",
+  "mse"
+ ],
+ "experiment": "codebooks_holdout",
+ "protocol": {
+  "starts": 8,
+  "n_train": 4194304,
+  "tol": 1e-10,
+  "max_iter": 2000,
+  "holdout_reps": 16,
+  "holdout_n": 16777216,
+  "workers": 24,
+  "dim": 200,
+  "seed_root": 20261108,
+  "init": "Forgy",
+  "selection": "lowest training MSE among starts on a shared training sample",
+  "stop": "relative decrease <= tol or max_iter",
+  "metric": "raw-centroid MSE per dimension on fresh holdout replicates",
+  "pairing": "all codebooks of one (source, bits, p, replicate) quantize the same points"
+ },
+ "codebooks": "codebooks.json"
+}

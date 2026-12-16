@@ -1,0 +1,29 @@
+{
+"statement": "If positive_definite_on_complement and gram_positive_definite: the Hessian of the distortion of C16-2D in all 32 coordinates is positive semidefinite with kernel equal to the rotation direction, so C16-2D is a strict local minimizer modulo rotations.",
+"positive_definite_on_complement": true, "cholesky_pivots_lower_min": 0.0091477156540660486,
+"gram_positive_definite": true, "gram_pivots_lower_min": 0.99999999999999922,
+"hessian_entry_radius_max": 1.321629011091785e-09,
+"float_eigenvalues_lowest": [3.1451685957453069e-17, 0.0037561452051033421, 0.0037561452051033816, 0.0050677088874806816],
+"enclosure_box": [[-0.89148077584873353, -0.89148077584739482], [0.95634806867052147, 0.95634806867144351], [2.0030054704699349, 2.003005470471654], [1.4447072160007131, 1.4447072160020511], [1.1815106603728511, 1.1815106603738454]],
+"edge_rule": {"n": 8, "tol": 1e-14},
+"arb_precision_bits": 128,
+"seconds": 0.111,
+"environment": {
+  "utc": "2026-12-07T13:52:22+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64",
+  "cpu_affinity": [47],
+  "loadavg": [23.02, 27.74, 22.81],
+  "flint": "3.5.0",
+  "flint_headers": "3.5.0",
+  "gmp": "6.3.0",
+  "mpfr": "4.2.2",
+  "compiler": "16.2.0",
+  "git_revision": "b384fbf2b74e0aeb7e76388d5557c194a4fac21f",
+  "git_dirty": false,
+  "argv": ["../../build/certified/planar_full_hessian", "--opt", "../../results/certified/certified_planar_optimum.json", "--n", "8", "--tol", "1e-14", "--prec", "128", "--out", "../../results/certified/certified_planar_full_hessian.json"],
+  "arb_precision_bits": 128,
+  "threads": 1,
+  "wall_seconds": 0.111,
+  "cpu_seconds": 0.113
+}
+}

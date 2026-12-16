@@ -1,0 +1,1 @@
+recheck: inner (exact rationals) True ; outer (bounds, inner boxes, cover) True ; same inner box True ; threshold and window of the far-field certificate True

@@ -1,0 +1,27 @@
+{
+"statement": "If all_checks_pass: a planar codebook of sixteen points that contains the origin and whose codewords of norm at least 6 number 3, 6, 9, 12 or 15 has distortion larger than U + 0.009, U = 0.1075984.",
+"mean_lambda_lower": 0.3990914949493386, "sup_W_upper": 0.01165727993519176, "dual_file": "../../results/certified/certified_cap_dual.json",
+"f_6_upper": 0.0045858518045726838, "margins_T6_lower": [0.0092962501890638313, 0.019903392384992447, 0.030510534580921064, 0.041117676776849674, 0.051724818972778294],
+"for_the_record": {"f_5_upper": 0.020041371791281997, "margins_T5_upper": [-0.013887029791000134, -0.026463167575135484, -0.039039305359270832, -0.051615443143406187, -0.064191580927541528]},
+"all_checks_pass": true,
+"arb_precision_bits": 128,
+"seconds": 0.002,
+"environment": {
+  "utc": "2026-12-07T18:49:18+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64",
+  "cpu_affinity": [46],
+  "loadavg": [2.58, 2.71, 2.50],
+  "flint": "3.5.0",
+  "flint_headers": "3.5.0",
+  "gmp": "6.3.0",
+  "mpfr": "4.2.2",
+  "compiler": "16.2.0",
+  "git_revision": "3ab968d260df6087d4b2dcacd3b6516c531a0c82",
+  "git_dirty": false,
+  "argv": ["../../build/certified/planar_farfield", "--dual", "../../results/certified/certified_cap_dual.json", "--out", "../../results/certified/certified_planar_farfield.json"],
+  "arb_precision_bits": 128,
+  "threads": 1,
+  "wall_seconds": 0.002,
+  "cpu_seconds": 0.005
+}
+}

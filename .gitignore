@@ -1,0 +1,6 @@
+# downloaded data (experiments/bounds/fetch_pp_grid.sh)
+data/
+# build outputs
+build/
+__pycache__/
+*.pyc

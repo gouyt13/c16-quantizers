@@ -1,0 +1,2 @@
+p,K,rate,restarts,n_train,n_test,best_train,best_test,se,gap_db,distinct_train_values,seconds
+8,16,0.5,256,16777216,67108864,0.6023284108832381,0.6024342429515794,3.979027407580088e-05,0.8093964528134483,15,16123.4

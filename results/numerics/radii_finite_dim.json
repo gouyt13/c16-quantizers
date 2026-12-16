@@ -1,0 +1,1922 @@
+{
+  "dims": [
+    {
+      "D": 16,
+      "coarse": [
+        {
+          "start": [
+            1.0,
+            1.0
+          ],
+          "shell_radii": [
+            1.6985672604724489,
+            1.7074667968181667
+          ],
+          "mse": 0.32425261157734275,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            1.7
+          ],
+          "shell_radii": [
+            1.6985672722825274,
+            1.707466784781
+          ],
+          "mse": 0.32425261157734253,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": [
+            1.0,
+            2.5
+          ],
+          "shell_radii": [
+            1.6985672603532491,
+            1.7074667969765405
+          ],
+          "mse": 0.32425261157734275,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.0
+          ],
+          "shell_radii": [
+            1.6985672554739843,
+            1.707466798144357
+          ],
+          "mse": 0.32425261157734275,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": [
+            1.7,
+            1.7
+          ],
+          "shell_radii": [
+            1.698567260347404,
+            1.7074667969709718
+          ],
+          "mse": 0.32425261157734275,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            2.5
+          ],
+          "shell_radii": [
+            1.6985672902489073,
+            1.7074667800294325
+          ],
+          "mse": 0.32425261157734253,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": [
+            2.5,
+            1.0
+          ],
+          "shell_radii": [
+            1.6985672603203896,
+            1.7074667970726565
+          ],
+          "mse": 0.324252611577343,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            1.7
+          ],
+          "shell_radii": [
+            1.69856726007095,
+            1.7074667973807336
+          ],
+          "mse": 0.32425261157734275,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            2.5
+          ],
+          "shell_radii": [
+            1.6985672603383608,
+            1.7074667969868975
+          ],
+          "mse": 0.32425261157734275,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        }
+      ],
+      "ladder": [
+        {
+          "shell_radii": [
+            1.698579697426171,
+            1.707458205933227
+          ],
+          "rho": 1.698579697426171,
+          "gamma": 1.2073552760080013,
+          "mse": 0.32425271757815033,
+          "gradient": [
+            -8.139647809934925e-17,
+            5.442694905877232e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 96,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6985799364741268,
+            1.7074580405497108
+          ],
+          "rho": 1.6985799364741268,
+          "gamma": 1.2073551590641955,
+          "mse": 0.3242527171214633,
+          "gradient": [
+            5.800481622797449e-18,
+            9.107298248878237e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6985796340986263,
+            1.7074582431101022
+          ],
+          "rho": 1.6985796340986263,
+          "gamma": 1.2073553022960217,
+          "mse": 0.32425271717110116,
+          "gradient": [
+            6.5865281978494394e-18,
+            2.0599841277224584e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 192,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6985796093305279,
+            1.7074582599299504
+          ],
+          "rho": 1.6985796093305279,
+          "gamma": 1.2073553141894504,
+          "mse": 0.3242527171808376,
+          "gradient": [
+            -9.412230109889785e-18,
+            5.421010862427522e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 256,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6985796282872678,
+            1.707458247157191
+          ],
+          "rho": 1.6985796282872678,
+          "gamma": 1.207355305157746,
+          "mse": 0.32425271716607285,
+          "gradient": [
+            1.5788694136820158e-17,
+            -5.583641188300348e-18
+          ],
+          "success": true,
+          "evaluations": 14,
+          "order": 128,
+          "panels": 2
+        }
+      ],
+      "shell_hessian_eigenvalues": [
+        0.10496626038686546,
+        0.21798685794387168
+      ],
+      "evaluations": {
+        "D_specific": {
+          "rho": 1.6985796093305279,
+          "gamma": 1.2073553141894504,
+          "mse_order256": 0.3242527171808376,
+          "mse_composite128": 0.32425271716607285,
+          "shell_gradient_order256": [
+            -9.412230109889785e-18,
+            5.421010862427522e-18
+          ]
+        },
+        "D_specific_rounded6": {
+          "rho": 1.69858,
+          "gamma": 1.207355,
+          "mse_order256": 0.3242527171808597,
+          "mse_composite128": 0.3242527171660936,
+          "shell_gradient_order256": [
+            2.968705832681937e-08,
+            -7.328778709719667e-08
+          ]
+        },
+        "gaussian_v1": {
+          "rho": 1.69785,
+          "gamma": 1.20801,
+          "mse_order256": 0.32425280824855296,
+          "mse_composite128": 0.3242528082385874,
+          "shell_gradient_order256": [
+            -5.1558505737692864e-05,
+            0.00015606932894376285
+          ]
+        }
+      },
+      "gain_D_specific_vs_v1": 9.106771536870895e-08,
+      "seconds": 6981.9435024261475
+    },
+    {
+      "D": 64,
+      "coarse": [
+        {
+          "start": [
+            1.0,
+            1.0
+          ],
+          "shell_radii": [
+            1.698000818835484,
+            1.7080896398477796
+          ],
+          "mse": 0.33728260252959164,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": [
+            1.0,
+            1.7
+          ],
+          "shell_radii": [
+            1.6980008161617328,
+            1.708089638119135
+          ],
+          "mse": 0.33728260252959175,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            2.5
+          ],
+          "shell_radii": [
+            1.6980008168195335,
+            1.708089638038594
+          ],
+          "mse": 0.33728260252959175,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.0
+          ],
+          "shell_radii": [
+            1.6980008160999136,
+            1.7080896382372484
+          ],
+          "mse": 0.33728260252959186,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.7
+          ],
+          "shell_radii": [
+            1.6980008163399498,
+            1.7080896379225812
+          ],
+          "mse": 0.33728260252959164,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            2.5
+          ],
+          "shell_radii": [
+            1.6980008163775964,
+            1.7080896378448063
+          ],
+          "mse": 0.33728260252959186,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            1.0
+          ],
+          "shell_radii": [
+            1.6980008159943476,
+            1.7080896392870863
+          ],
+          "mse": 0.33728260252959186,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": [
+            2.5,
+            1.7
+          ],
+          "shell_radii": [
+            1.6980008164887341,
+            1.7080896380127475
+          ],
+          "mse": 0.33728260252959186,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            2.5
+          ],
+          "shell_radii": [
+            1.698000816158265,
+            1.7080896381225192
+          ],
+          "mse": 0.33728260252959175,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        }
+      ],
+      "ladder": [
+        {
+          "shell_radii": [
+            1.6980174730348034,
+            1.7080781976198613
+          ],
+          "rho": 1.6980174730348034,
+          "gamma": 1.2077936763338997,
+          "mse": 0.3372827077270494,
+          "gradient": [
+            -1.4246416546459528e-16,
+            7.19910242530375e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 96,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6980176460990295,
+            1.708078077008204
+          ],
+          "rho": 1.6980176460990295,
+          "gamma": 1.2077935910485789,
+          "mse": 0.33728270727540544,
+          "gradient": [
+            1.0354130747236567e-17,
+            -6.5052130349130266e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6980173373652006,
+            1.7080782842076705
+          ],
+          "rho": 1.6980173373652006,
+          "gamma": 1.2077937375607266,
+          "mse": 0.33728270725254506,
+          "gradient": [
+            1.3457659465976324e-17,
+            2.0599841277224584e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 192,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6980173145185966,
+            1.7080782996340083
+          ],
+          "rho": 1.6980173145185966,
+          "gamma": 1.2077937484687948,
+          "mse": 0.3372827072543838,
+          "gradient": [
+            1.9095510762900947e-17,
+            -8.131516293641283e-18
+          ],
+          "success": true,
+          "evaluations": 15,
+          "order": 256,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6980173736211037,
+            1.7080782598874855
+          ],
+          "rho": 1.6980173736211037,
+          "gamma": 1.207793720363759,
+          "mse": 0.33728270724528797,
+          "gradient": [
+            5.285485590866834e-19,
+            -9.053088140253962e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 2
+        }
+      ],
+      "shell_hessian_eigenvalues": [
+        0.0867465979426639,
+        0.20459045173641585
+      ],
+      "evaluations": {
+        "D_specific": {
+          "rho": 1.6980173145185966,
+          "gamma": 1.2077937484687948,
+          "mse_order256": 0.3372827072543838,
+          "mse_composite128": 0.3372827072452884,
+          "shell_gradient_order256": [
+            1.9095510762900947e-17,
+            -8.131516293641283e-18
+          ]
+        },
+        "D_specific_rounded6": {
+          "rho": 1.698017,
+          "gamma": 1.207794,
+          "mse_order256": 0.3372827072543958,
+          "mse_composite128": 0.3372827072453033,
+          "shell_gradient_order256": [
+            -1.7867161544092526e-08,
+            5.063106095178679e-08
+          ]
+        },
+        "gaussian_v1": {
+          "rho": 1.69785,
+          "gamma": 1.20801,
+          "mse_order256": 0.3372827149799742,
+          "mse_composite128": 0.3372827149729415,
+          "shell_gradient_order256": [
+            -4.170674861374339e-06,
+            4.8238546647438424e-05
+          ]
+        }
+      },
+      "gain_D_specific_vs_v1": 7.725590389640047e-09,
+      "seconds": 8696.454357862473
+    },
+    {
+      "D": 128,
+      "coarse": [
+        {
+          "start": [
+            1.0,
+            1.0
+          ],
+          "shell_radii": [
+            1.6979163876776806,
+            1.7082369868880947
+          ],
+          "mse": 0.3394269290412897,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            1.7
+          ],
+          "shell_radii": [
+            1.6979163877028571,
+            1.7082369868517704
+          ],
+          "mse": 0.3394269290412897,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            2.5
+          ],
+          "shell_radii": [
+            1.6979163877112404,
+            1.708236986831347
+          ],
+          "mse": 0.3394269290412897,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.0
+          ],
+          "shell_radii": [
+            1.6979163876168832,
+            1.7082369870119305
+          ],
+          "mse": 0.3394269290412897,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.7
+          ],
+          "shell_radii": [
+            1.6979163879441024,
+            1.7082369865895606
+          ],
+          "mse": 0.3394269290412897,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            2.5
+          ],
+          "shell_radii": [
+            1.6979163878827686,
+            1.708236986616402
+          ],
+          "mse": 0.3394269290412897,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            1.0
+          ],
+          "shell_radii": [
+            1.697916387548896,
+            1.708236987887571
+          ],
+          "mse": 0.33942692904128957,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": [
+            2.5,
+            1.7
+          ],
+          "shell_radii": [
+            1.6979163879118608,
+            1.7082369868214495
+          ],
+          "mse": 0.3394269290412897,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            2.5
+          ],
+          "shell_radii": [
+            1.6979163876971193,
+            1.7082369868574732
+          ],
+          "mse": 0.3394269290412897,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        }
+      ],
+      "ladder": [
+        {
+          "shell_radii": [
+            1.697933809483408,
+            1.7082250289081256
+          ],
+          "rho": 1.697933809483408,
+          "gamma": 1.2078975017335216,
+          "mse": 0.3394270341620462,
+          "gradient": [
+            -1.508396272470458e-16,
+            1.0115606269289756e-16
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 96,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6979339655786592,
+            1.708224919811068
+          ],
+          "rho": 1.6979339655786592,
+          "gamma": 1.2078974245902525,
+          "mse": 0.33942703371238403,
+          "gradient": [
+            -8.890457814381136e-18,
+            -6.5052130349130266e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6979336714523563,
+            1.7082251172478973
+          ],
+          "rho": 1.6979336714523563,
+          "gamma": 1.2078975641991734,
+          "mse": 0.3394270336790136,
+          "gradient": [
+            -1.3145951341386741e-17,
+            -1.474514954580286e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 192,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6979336469532533,
+            1.70822513377931
+          ],
+          "rho": 1.6979336469532533,
+          "gamma": 1.2078975758886472,
+          "mse": 0.33942703367984717,
+          "gradient": [
+            1.0909784360635388e-18,
+            -8.700722434196173e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 256,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6979337077878676,
+            1.7082250928665133
+          ],
+          "rho": 1.6979337077878676,
+          "gamma": 1.2078975469589313,
+          "mse": 0.3394270336723142,
+          "gradient": [
+            -8.998878031629687e-18,
+            -1.984089975648473e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 2
+        }
+      ],
+      "shell_hessian_eigenvalues": [
+        0.08387983689098237,
+        0.202481861805543
+      ],
+      "evaluations": {
+        "D_specific": {
+          "rho": 1.6979336469532533,
+          "gamma": 1.2078975758886472,
+          "mse_order256": 0.33942703367984717,
+          "mse_composite128": 0.3394270336723144,
+          "shell_gradient_order256": [
+            1.0909784360635388e-18,
+            -8.700722434196173e-18
+          ]
+        },
+        "D_specific_rounded6": {
+          "rho": 1.697934,
+          "gamma": 1.207898,
+          "mse_order256": 0.3394270336798958,
+          "mse_composite128": 0.33942703367236426,
+          "shell_gradient_order256": [
+            6.546763962424939e-08,
+            1.2436017151883105e-07
+          ]
+        },
+        "gaussian_v1": {
+          "rho": 1.69785,
+          "gamma": 1.20801,
+          "mse_order256": 0.33942703570797694,
+          "mse_composite128": 0.33942703570150246,
+          "shell_gradient_order256": [
+            -1.505837491500066e-06,
+            2.4719481858427974e-05
+          ]
+        }
+      },
+      "gain_D_specific_vs_v1": 2.028129775233367e-09,
+      "seconds": 6328.78364276886
+    },
+    {
+      "D": 200,
+      "coarse": [
+        {
+          "start": [
+            1.0,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978861018369527,
+            1.708292902222077
+          ],
+          "mse": 0.340196974046052,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            1.7
+          ],
+          "shell_radii": [
+            1.6978861195762298,
+            1.7082928964614092
+          ],
+          "mse": 0.34019697404605187,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": [
+            1.0,
+            2.5
+          ],
+          "shell_radii": [
+            1.6978861018451041,
+            1.7082929022089806
+          ],
+          "mse": 0.340196974046052,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978861017512599,
+            1.708292902385766
+          ],
+          "mse": 0.340196974046052,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.7
+          ],
+          "shell_radii": [
+            1.6978861021154559,
+            1.7082929019176523
+          ],
+          "mse": 0.340196974046052,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            2.5
+          ],
+          "shell_radii": [
+            1.697886101975946,
+            1.7082929020362119
+          ],
+          "mse": 0.340196974046052,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978861018506766,
+            1.708292902216997
+          ],
+          "mse": 0.340196974046052,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            1.7
+          ],
+          "shell_radii": [
+            1.6978861019687541,
+            1.708292902195937
+          ],
+          "mse": 0.340196974046052,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            2.5
+          ],
+          "shell_radii": [
+            1.6978861020014402,
+            1.7082929020822488
+          ],
+          "mse": 0.340196974046052,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        }
+      ],
+      "ladder": [
+        {
+          "shell_radii": [
+            1.6979038015280408,
+            1.708280756188634
+          ],
+          "rho": 1.6979038015280408,
+          "gamma": 1.2079369068714663,
+          "mse": 0.3401970791436151,
+          "gradient": [
+            -1.6851212265855953e-16,
+            1.0787811616230769e-16
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 96,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.697903951079824,
+            1.708280651532465
+          ],
+          "rho": 1.697903951079824,
+          "gamma": 1.2079368328683795,
+          "mse": 0.3401970786947167,
+          "gradient": [
+            -1.566672139241554e-17,
+            -9.974659986866641e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6979036635370703,
+            1.708280844562745
+          ],
+          "rho": 1.6979036635370703,
+          "gamma": 1.2079369693613995,
+          "mse": 0.3401970786577285,
+          "gradient": [
+            -2.1141942363467336e-18,
+            -3.7947076036992655e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 192,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6979036386415765,
+            1.7082808613590663
+          ],
+          "rho": 1.6979036386415765,
+          "gamma": 1.2079369812381922,
+          "mse": 0.34019707865821713,
+          "gradient": [
+            1.0089856467693226e-17,
+            -7.535205098774256e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 256,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6979036992309235,
+            1.7082808206109108
+          ],
+          "rho": 1.6979036992309235,
+          "gamma": 1.207936952424895,
+          "mse": 0.34019707865126203,
+          "gradient": [
+            1.4812912181583204e-17,
+            -5.692061405548898e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 2
+        }
+      ],
+      "shell_hessian_eigenvalues": [
+        0.08285940423141644,
+        0.20173083370431932
+      ],
+      "evaluations": {
+        "D_specific": {
+          "rho": 1.6979036386415765,
+          "gamma": 1.2079369812381922,
+          "mse_order256": 0.34019707865821713,
+          "mse_composite128": 0.34019707865126225,
+          "shell_gradient_order256": [
+            1.0089856467693226e-17,
+            -7.535205098774256e-18
+          ]
+        },
+        "D_specific_rounded6": {
+          "rho": 1.697904,
+          "gamma": 1.207937,
+          "mse_order256": 0.34019707865822457,
+          "mse_composite128": 0.34019707865126825,
+          "shell_gradient_order256": [
+            3.941888998152337e-08,
+            2.1653393954073306e-08
+          ]
+        },
+        "gaussian_v1": {
+          "rho": 1.69785,
+          "gamma": 1.20801,
+          "mse_order256": 0.3401970795051825,
+          "mse_composite128": 0.3401970794989079,
+          "shell_gradient_order256": [
+            -8.360768965787687e-07,
+            1.5969288992196122e-05
+          ]
+        }
+      },
+      "gain_D_specific_vs_v1": 8.469653867138049e-10,
+      "seconds": 6425.592176198959
+    },
+    {
+      "D": 256,
+      "coarse": [
+        {
+          "start": [
+            1.0,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978743219945074,
+            1.7083150542741874
+          ],
+          "mse": 0.3404961623639562,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            1.7
+          ],
+          "shell_radii": [
+            1.6978743220127361,
+            1.7083150542479015
+          ],
+          "mse": 0.3404961623639562,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            2.5
+          ],
+          "shell_radii": [
+            1.6978743219989243,
+            1.708315054267148
+          ],
+          "mse": 0.3404961623639562,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978743219023313,
+            1.7083150544490142
+          ],
+          "mse": 0.3404961623639562,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.7
+          ],
+          "shell_radii": [
+            1.6978743222817996,
+            1.7083150539619834
+          ],
+          "mse": 0.3404961623639562,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            2.5
+          ],
+          "shell_radii": [
+            1.697874342576749,
+            1.7083150458841083
+          ],
+          "mse": 0.3404961623639562,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": [
+            2.5,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978743220056707,
+            1.7083150542734096
+          ],
+          "mse": 0.3404961623639562,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            1.7
+          ],
+          "shell_radii": [
+            1.6978743220931418,
+            1.7083150542562544
+          ],
+          "mse": 0.3404961623639563,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            2.5
+          ],
+          "shell_radii": [
+            1.6978743220477426,
+            1.7083150542481154
+          ],
+          "mse": 0.3404961623639563,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        }
+      ],
+      "ladder": [
+        {
+          "shell_radii": [
+            1.6978921301435812,
+            1.708302834829477
+          ],
+          "rho": 1.6978921301435812,
+          "gamma": 1.2079525188281257,
+          "mse": 0.34049626745314265,
+          "gradient": [
+            -1.7661653389788867e-16,
+            9.139824314052802e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 96,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978922770807447,
+            1.7083027319478614
+          ],
+          "rho": 1.6978922770807447,
+          "gamma": 1.2079524460798376,
+          "mse": 0.3404962670045475,
+          "gradient": [
+            -9.053088140253962e-18,
+            2.0383000842727483e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.697891992352744,
+            1.7083029230931055
+          ],
+          "rho": 1.697891992352744,
+          "gamma": 1.207952581239936,
+          "mse": 0.3404962669661782,
+          "gradient": [
+            1.8458541986565713e-17,
+            -5.312590645178972e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 192,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978919673059203,
+            1.7083029399906442
+          ],
+          "rho": 1.6978919673059203,
+          "gamma": 1.2079525931883002,
+          "mse": 0.34049626696653534,
+          "gradient": [
+            -4.8382521947165635e-18,
+            -1.8865117801247777e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 256,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978920276760467,
+            1.7083028993898497
+          ],
+          "rho": 1.6978920276760467,
+          "gamma": 1.207952564479203,
+          "mse": 0.3404962669598056,
+          "gradient": [
+            4.824699667560495e-18,
+            -2.7321894746634712e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 2
+        }
+      ],
+      "shell_hessian_eigenvalues": [
+        0.0824642219672529,
+        0.2014399045021218
+      ],
+      "evaluations": {
+        "D_specific": {
+          "rho": 1.6978919673059203,
+          "gamma": 1.2079525931883002,
+          "mse_order256": 0.34049626696653534,
+          "mse_composite128": 0.34049626695980584,
+          "shell_gradient_order256": [
+            -4.8382521947165635e-18,
+            -1.8865117801247777e-17
+          ]
+        },
+        "D_specific_rounded6": {
+          "rho": 1.697892,
+          "gamma": 1.207953,
+          "mse_order256": 0.34049626696656576,
+          "mse_composite128": 0.3404962669598388,
+          "shell_gradient_order256": [
+            3.041857535814914e-08,
+            1.0426380740006266e-07
+          ]
+        },
+        "gaussian_v1": {
+          "rho": 1.69785,
+          "gamma": 1.20801,
+          "mse_order256": 0.34049626748801776,
+          "mse_composite128": 0.3404962674818205,
+          "shell_gradient_order256": [
+            -6.150837760661421e-07,
+            1.2528554628646381e-05
+          ]
+        }
+      },
+      "gain_D_specific_vs_v1": 5.214824128074724e-10,
+      "seconds": 6235.386201381683
+    },
+    {
+      "D": 768,
+      "coarse": [
+        {
+          "start": [
+            1.0,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978462478625902,
+            1.7083687123354994
+          ],
+          "mse": 0.3412078984739644,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            1.7
+          ],
+          "shell_radii": [
+            1.697846248147806,
+            1.7083687117443551
+          ],
+          "mse": 0.3412078984739645,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            2.5
+          ],
+          "shell_radii": [
+            1.697846248130945,
+            1.7083687117152744
+          ],
+          "mse": 0.3412078984739645,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978462480102603,
+            1.708368711986064
+          ],
+          "mse": 0.3412078984739646,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.7
+          ],
+          "shell_radii": [
+            1.6978462503230622,
+            1.708368698402433
+          ],
+          "mse": 0.3412078984739644,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": [
+            1.7,
+            2.5
+          ],
+          "shell_radii": [
+            1.697846248184872,
+            1.7083687116936552
+          ],
+          "mse": 0.3412078984739644,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            1.0
+          ],
+          "shell_radii": [
+            1.697846248123541,
+            1.7083687117931683
+          ],
+          "mse": 0.3412078984739645,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            1.7
+          ],
+          "shell_radii": [
+            1.6978462481472045,
+            1.7083687117823123
+          ],
+          "mse": 0.3412078984739645,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            2.5
+          ],
+          "shell_radii": [
+            1.697846247682847,
+            1.708368712159376
+          ],
+          "mse": 0.3412078984739645,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        }
+      ],
+      "ladder": [
+        {
+          "shell_radii": [
+            1.6978643153998372,
+            1.7083563169143163
+          ],
+          "rho": 1.6978643153998372,
+          "gamma": 1.2079903363729876,
+          "mse": 0.3412080035446703,
+          "gradient": [
+            -1.9338100998994578e-16,
+            1.201296007113939e-16
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 96,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.697864455943534,
+            1.7083562183721137
+          ],
+          "rho": 1.697864455943534,
+          "gamma": 1.207990266693128,
+          "mse": 0.3412080030968093,
+          "gradient": [
+            1.7780915628762273e-17,
+            -2.8189256484623115e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978641785133963,
+            1.7083564046277038
+          ],
+          "rho": 1.6978641785133963,
+          "gamma": 1.2079903983957188,
+          "mse": 0.34120800305521315,
+          "gradient": [
+            1.0706496453294356e-18,
+            1.463672932855431e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 192,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978641531123755,
+            1.7083564217623384
+          ],
+          "rho": 1.6978641531123755,
+          "gamma": 1.207990410511735,
+          "mse": 0.34120800305526267,
+          "gradient": [
+            1.8092623753351855e-18,
+            -2.4584284261108813e-17
+          ],
+          "success": true,
+          "evaluations": 15,
+          "order": 256,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978642127029142,
+            1.7083563816857914
+          ],
+          "rho": 1.6978642127029142,
+          "gamma": 1.2079903821733369,
+          "mse": 0.34120800304906995,
+          "gradient": [
+            -8.768485069976517e-18,
+            1.566672139241554e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 2
+        }
+      ],
+      "shell_hessian_eigenvalues": [
+        0.08152712345595814,
+        0.20074977103294445
+      ],
+      "evaluations": {
+        "D_specific": {
+          "rho": 1.6978641531123755,
+          "gamma": 1.207990410511735,
+          "mse_order256": 0.34120800305526267,
+          "mse_composite128": 0.34120800304907006,
+          "shell_gradient_order256": [
+            1.8092623753351855e-18,
+            -2.4584284261108813e-17
+          ]
+        },
+        "D_specific_rounded6": {
+          "rho": 1.697864,
+          "gamma": 1.20799,
+          "mse_order256": 0.34120800305529797,
+          "mse_composite128": 0.3412080030491036,
+          "shell_gradient_order256": [
+            -4.338498040402754e-08,
+            -1.1034365450280107e-07
+          ]
+        },
+        "gaussian_v1": {
+          "rho": 1.69785,
+          "gamma": 1.20801,
+          "mse_order256": 0.34120800311543253,
+          "mse_composite128": 0.34120800310941946,
+          "shell_gradient_order256": [
+            -1.7553296960095877e-07,
+            4.254118918888602e-06
+          ]
+        }
+      },
+      "gain_D_specific_vs_v1": 6.016986908718991e-11,
+      "seconds": 7891.928628206253
+    },
+    {
+      "D": 1536,
+      "coarse": [
+        {
+          "start": [
+            1.0,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978392203077337,
+            1.708382327434742
+          ],
+          "mse": 0.3413856966677453,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            1.7
+          ],
+          "shell_radii": [
+            1.697839220558025,
+            1.7083823269437322
+          ],
+          "mse": 0.3413856966677452,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            2.5
+          ],
+          "shell_radii": [
+            1.6978392205034696,
+            1.708382326966415
+          ],
+          "mse": 0.3413856966677452,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978392204133919,
+            1.708382327195539
+          ],
+          "mse": 0.3413856966677452,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.7
+          ],
+          "shell_radii": [
+            1.6978392208414397,
+            1.7083823266482359
+          ],
+          "mse": 0.3413856966677451,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            2.5
+          ],
+          "shell_radii": [
+            1.697839231955447,
+            1.708382321831063
+          ],
+          "mse": 0.3413856966677452,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+        },
+        {
+          "start": [
+            2.5,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978392205292918,
+            1.708382326998095
+          ],
+          "mse": 0.3413856966677452,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            1.7
+          ],
+          "shell_radii": [
+            1.697839220539986,
+            1.708382326988485
+          ],
+          "mse": 0.3413856966677452,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            2.5
+          ],
+          "shell_radii": [
+            1.6978392195443563,
+            1.7083823277718426
+          ],
+          "mse": 0.3413856966677452,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        }
+      ],
+      "ladder": [
+        {
+          "shell_radii": [
+            1.6978573527906005,
+            1.708369888118734
+          ],
+          "rho": 1.6978573527906005,
+          "gamma": 1.2079999326636601,
+          "mse": 0.34138580173415556,
+          "gradient": [
+            -1.9184957442131e-16,
+            1.4040418133687282e-16
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 96,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978574917006657,
+            1.7083697906853645
+          ],
+          "rho": 1.6978574917006657,
+          "gamma": 1.207999863767864,
+          "mse": 0.34138580128648033,
+          "gradient": [
+            1.0950441942103595e-17,
+            -1.951563910473908e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978572162262253,
+            1.7083699756301423
+          ],
+          "rho": 1.6978572162262253,
+          "gamma": 1.2079999945435704,
+          "mse": 0.34138580124409135,
+          "gradient": [
+            -2.0599841277224584e-17,
+            -4.119968255444917e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 192,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.697857190737783,
+            1.7083699928233387
+          ],
+          "rho": 1.697857190737783,
+          "gamma": 1.2080000067009962,
+          "mse": 0.34138580124406537,
+          "gradient": [
+            6.0647559023407904e-18,
+            -8.673617379884035e-19
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 256,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978572500868911,
+            1.7083699529091714
+          ],
+          "rho": 1.6978572500868911,
+          "gamma": 1.2079999784774178,
+          "mse": 0.34138580123800655,
+          "gradient": [
+            -4.0657581468206416e-19,
+            -8.890457814381136e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 2
+        }
+      ],
+      "shell_hessian_eigenvalues": [
+        0.08129369146531289,
+        0.20057779774239787
+      ],
+      "evaluations": {
+        "D_specific": {
+          "rho": 1.697857190737783,
+          "gamma": 1.2080000067009962,
+          "mse_order256": 0.34138580124406537,
+          "mse_composite128": 0.34138580123800677,
+          "shell_gradient_order256": [
+            6.0647559023407904e-18,
+            -8.673617379884035e-19
+          ]
+        },
+        "D_specific_rounded6": {
+          "rho": 1.697857,
+          "gamma": 1.208,
+          "mse_order256": 0.34138580124406737,
+          "mse_composite128": 0.34138580123800955,
+          "shell_gradient_order256": [
+            -2.037553603104718e-08,
+            -1.0682140399282617e-08
+          ]
+        },
+        "gaussian_v1": {
+          "rho": 1.69785,
+          "gamma": 1.20801,
+          "mse_order256": 0.34138580125968765,
+          "mse_composite128": 0.3413858012537204,
+          "shell_gradient_order256": [
+            -8.43704250588732e-08,
+            2.167875832264699e-06
+          ]
+        }
+      },
+      "gain_D_specific_vs_v1": 1.5622281246407965e-11,
+      "seconds": 6472.534296035767
+    },
+    {
+      "D": null,
+      "coarse": [
+        {
+          "start": [
+            1.0,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978321879231297,
+            1.7083960227339958
+          ],
+          "mse": 0.3415634405112423,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            1.7
+          ],
+          "shell_radii": [
+            1.6978321881424692,
+            1.7083960223291392
+          ],
+          "mse": 0.34156344051124243,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.0,
+            2.5
+          ],
+          "shell_radii": [
+            1.6978321880669036,
+            1.7083960223830965
+          ],
+          "mse": 0.34156344051124243,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978321879910683,
+            1.708396022590449
+          ],
+          "mse": 0.34156344051124243,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            1.7
+          ],
+          "shell_radii": [
+            1.6978321884294116,
+            1.7083960220303538
+          ],
+          "mse": 0.34156344051124243,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            1.7,
+            2.5
+          ],
+          "shell_radii": [
+            1.697832188153123,
+            1.7083960223119752
+          ],
+          "mse": 0.34156344051124243,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            1.0
+          ],
+          "shell_radii": [
+            1.6978321881096423,
+            1.7083960223883643
+          ],
+          "mse": 0.34156344051124243,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            1.7
+          ],
+          "shell_radii": [
+            1.697832188109313,
+            1.7083960223798944
+          ],
+          "mse": 0.34156344051124243,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        },
+        {
+          "start": [
+            2.5,
+            2.5
+          ],
+          "shell_radii": [
+            1.6978321881063305,
+            1.7083960223776649
+          ],
+          "mse": 0.34156344051124243,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+        }
+      ],
+      "ladder": [
+        {
+          "shell_radii": [
+            1.6978503854367855,
+            1.708383539451307
+          ],
+          "rho": 1.6978503854367855,
+          "gamma": 1.2080095856134947,
+          "mse": 0.3415635455734878,
+          "gradient": [
+            -1.8171228410857054e-16,
+            1.5016200088924236e-16
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 96,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978505227121672,
+            1.7083834431275748
+          ],
+          "rho": 1.6978505227121672,
+          "gamma": 1.2080095175023307,
+          "mse": 0.3415635451259996,
+          "gradient": [
+            2.6020852139652106e-18,
+            -1.9949319973733282e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978502492335221,
+            1.7083836267345234
+          ],
+          "rho": 1.6978502492335221,
+          "gamma": 1.208009647332049,
+          "mse": 0.3415635450828236,
+          "gradient": [
+            3.1170812458958252e-18,
+            1.7780915628762273e-17
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 192,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.697850223658029,
+            1.70838364398605
+          ],
+          "rho": 1.697850223658029,
+          "gamma": 1.2080096595307206,
+          "mse": 0.34156354508272213,
+          "gradient": [
+            -3.042542346537447e-18,
+            -5.908901840045999e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 256,
+          "panels": 1
+        },
+        {
+          "shell_radii": [
+            1.6978502827494946,
+            1.708383604245174
+          ],
+          "rho": 1.6978502827494946,
+          "gamma": 1.2080096314296775,
+          "mse": 0.3415635450767973,
+          "gradient": [
+            7.101524229780054e-18,
+            8.348356728138384e-18
+          ],
+          "success": true,
+          "evaluations": 7,
+          "order": 128,
+          "panels": 2
+        }
+      ],
+      "shell_hessian_eigenvalues": [
+        0.0810605965902309,
+        0.20040604752687152
+      ],
+      "evaluations": {
+        "D_specific": {
+          "rho": 1.697850223658029,
+          "gamma": 1.2080096595307206,
+          "mse_order256": 0.34156354508272213,
+          "mse_composite128": 0.34156354507679754,
+          "shell_gradient_order256": [
+            -3.042542346537447e-18,
+            -5.908901840045999e-18
+          ]
+        },
+        "D_specific_rounded6": {
+          "rho": 1.69785,
+          "gamma": 1.20801,
+          "mse_order256": 0.3415635450827399,
+          "mse_composite128": 0.34156354507681863,
+          "shell_gradient_order256": [
+            -5.779587936304053e-10,
+            7.474153199458046e-08
+          ]
+        },
+        "gaussian_v1": {
+          "rho": 1.69785,
+          "gamma": 1.20801,
+          "mse_order256": 0.3415635450827399,
+          "mse_composite128": 0.34156354507681863,
+          "shell_gradient_order256": [
+            -5.779587936304053e-10,
+            7.474153199458046e-08
+          ]
+        }
+      },
+      "gain_D_specific_vs_v1": 1.7763568394002505e-14,
+      "seconds": 916.8054473400116
+    }
+  ],
+  "protocol": {
+    "source": "exact marginal of 4 coordinates of sqrt(D) x uniform unit vector in R^D (D=None: N(0,I4))",
+    "radial": "analytic incomplete-beta tails (population_dim.py)",
+    "v1": [
+      1.69785,
+      1.20801
+    ]
+  },
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35"
+  }
+}

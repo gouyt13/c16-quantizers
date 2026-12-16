@@ -1,0 +1,9 @@
+p=8 K=16 restarts 32/256 best train 0.6023347 its 1000 2018s
+p=8 K=16 restarts 64/256 best train 0.6023347 its 1000 4033s
+p=8 K=16 restarts 96/256 best train 0.6023347 its 1000 6047s
+p=8 K=16 restarts 128/256 best train 0.6023284 its 1000 8062s
+p=8 K=16 restarts 160/256 best train 0.6023284 its 1000 10077s
+p=8 K=16 restarts 192/256 best train 0.6023284 its 1000 12092s
+p=8 K=16 restarts 224/256 best train 0.6023284 its 1000 14107s
+p=8 K=16 restarts 256/256 best train 0.6023284 its 1000 16122s
+{"p": 8, "K": 16, "rate": 0.5, "restarts": 256, "n_train": 16777216, "n_test": 67108864, "best_train": 0.6023284108832381, "best_test": 0.6024342429515794, "se": 3.979027407580088e-05, "gap_db": 0.8093964528134483, "distinct_train_values": 15, "seconds": 16123.4}

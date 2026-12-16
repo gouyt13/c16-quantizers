@@ -1,0 +1,778 @@
+{
+ "group_order": 72,
+ "G_preserves_C16_for_all_radii": true,
+ "gram_automorphisms_inner_shell": 72,
+ "fixed_space_lattice_size": 40,
+ "orbit_types_size_le_16": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   2,
+   12
+  ]
+ ],
+ "orbit_sizes_le_16": [
+  1,
+  6,
+  9,
+  12
+ ],
+ "orbit_size_partitions_of_16": [
+  [
+   1,
+   6,
+   9
+  ]
+ ],
+ "A_plus_minus_distinct": true,
+ "P_plus_minus_distinct": true,
+ "minus_I_normalizes_G": true,
+ "rot60_rot60_normalizes_G": true,
+ "rot60_rot60_maps_Aplus_to_Aminus": true,
+ "rot60_rot60_maps_Pplus_to_Pminus": true,
+ "minus_I_in_G": false,
+ "types": [
+  {
+   "dim": 0,
+   "stabilizer_order": 72,
+   "orbit_size": 1,
+   "basis": []
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 12,
+   "orbit_size": 6,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+1r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 12,
+   "orbit_size": 6,
+   "basis": [
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 12,
+   "orbit_size": 6,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+-1r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 12,
+   "orbit_size": 6,
+   "basis": [
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+-1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 12,
+   "orbit_size": 6,
+   "basis": [
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 12,
+   "orbit_size": 6,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 8,
+   "orbit_size": 9,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(-1/2+0r3)",
+     "(0+-1/2r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 8,
+   "orbit_size": 9,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(-1/2+0r3)",
+     "(0+1/2r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 8,
+   "orbit_size": 9,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+1r3)",
+     "(1+0r3)",
+     "(0+-1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 8,
+   "orbit_size": 9,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 8,
+   "orbit_size": 9,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+1r3)",
+     "(1+0r3)",
+     "(0+1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 8,
+   "orbit_size": 9,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+-1r3)",
+     "(-2+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 8,
+   "orbit_size": 9,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+-1r3)",
+     "(1+0r3)",
+     "(0+1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 8,
+   "orbit_size": 9,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+1r3)",
+     "(-2+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 1,
+   "stabilizer_order": 8,
+   "orbit_size": 9,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+-1r3)",
+     "(1+0r3)",
+     "(0+-1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 6,
+   "orbit_size": 12,
+   "basis": [
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 6,
+   "orbit_size": 12,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 4,
+   "orbit_size": 18,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 4,
+   "orbit_size": 18,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+-1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 4,
+   "orbit_size": 18,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+-1r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 4,
+   "orbit_size": 18,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+1r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 4,
+   "orbit_size": 18,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+1r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+-1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 4,
+   "orbit_size": 18,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 4,
+   "orbit_size": 18,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+-1r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 4,
+   "orbit_size": 18,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+-1r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+-1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 4,
+   "orbit_size": 18,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+1r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)",
+     "(-1+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(-1/2+0r3)",
+     "(0+1/2r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+1/2r3)",
+     "(1/2+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)",
+     "(1+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(-1/2+0r3)",
+     "(0+-1/2r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+1/2r3)",
+     "(-1/2+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(-1/2+0r3)",
+     "(0+1/2r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+-1/2r3)",
+     "(-1/2+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 2,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(-1/2+0r3)",
+     "(0+-1/2r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+-1/2r3)",
+     "(1/2+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 3,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 3,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+1r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 3,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+-1r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 3,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+-1r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 3,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 3,
+   "stabilizer_order": 2,
+   "orbit_size": 36,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)"
+    ]
+   ]
+  },
+  {
+   "dim": 4,
+   "stabilizer_order": 1,
+   "orbit_size": 72,
+   "basis": [
+    [
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)",
+     "(0+0r3)"
+    ],
+    [
+     "(0+0r3)",
+     "(0+0r3)",
+     "(0+0r3)",
+     "(1+0r3)"
+    ]
+   ]
+  }
+ ],
+ "conclusion": "Every 16-point G-invariant codebook is {0} u A_s(r1) u P_t(r2), s,t in {+,-}; up to -I it is C16(r1, r2) (s != t) or the aligned family (s = t).",
+ "environment": {
+  "float_mode": {
+   "subnormals_preserved": true,
+   "round_to_nearest_even": true
+  },
+  "utc": "2026-12-07T16:49:46+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "cpu_affinity": [
+   24
+  ],
+  "loadavg": [
+   25.27197265625,
+   25.2841796875,
+   24.91748046875
+  ],
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "git_revision": "b384fbf2b74e0aeb7e76388d5557c194a4fac21f",
+  "git_dirty": false,
+  "argv": [
+   "symmetry.py",
+   "--out",
+   "../../results/certified/certified_symmetry.json"
+  ]
+ }
+}

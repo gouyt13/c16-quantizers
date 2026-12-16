@@ -1,0 +1,85 @@
+{
+ "group_order": 72,
+ "G_preserves_C16_for_all_radii": true,
+ "gram_automorphisms_inner_shell": 72,
+ "fixed_space_lattice_size": 40,
+ "orbit_types_size_le_16": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   2,
+   12
+  ]
+ ],
+ "orbit_sizes_le_16": [
+  1,
+  6,
+  9,
+  12
+ ],
+ "orbit_size_partitions_of_16": [
+  [
+   1,
+   6,
+   9
+  ]
+ ],
+ "A_plus_minus_distinct": true,
+ "P_plus_minus_distinct": true,
+ "minus_I_normalizes_G": true,
+ "rot60_rot60_normalizes_G": true,
+ "rot60_rot60_maps_Aplus_to_Aminus": true,
+ "rot60_rot60_maps_Pplus_to_Pminus": true,
+ "minus_I_in_G": false,
+ "conclusion": "Every 16-point G-invariant codebook is {0} u A_s(r1) u P_t(r2), s,t in {+,-}; up to -I it is C16(r1, r2) (s != t) or the aligned family (s = t)."
+}
+0 72 1
+1 12 6
+1 12 6
+1 12 6
+1 12 6
+1 12 6
+1 12 6
+1 8 9
+1 8 9
+1 8 9
+1 8 9
+1 8 9
+1 8 9
+1 8 9
+1 8 9
+1 8 9
+2 6 12
+2 6 12
+2 4 18
+2 4 18
+2 4 18
+2 4 18
+2 4 18
+2 4 18
+2 4 18
+2 4 18
+2 4 18
+2 2 36
+2 2 36
+2 2 36
+2 2 36
+2 2 36
+2 2 36
+3 2 36
+3 2 36
+3 2 36
+3 2 36
+3 2 36
+3 2 36
+4 1 72

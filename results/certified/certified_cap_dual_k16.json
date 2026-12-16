@@ -1,0 +1,25 @@
+{
+"k16_p8": {"p": 8, "K": 16, "knots_file": "results/numerics/k16_family/dual_bound/dual_p8_K16_lambda.txt", "knot_spacing": "1/10", "knots": 91, "lambda_max_upper": 63.62076933044748, "mean_lambda": [5.8173911613710514, 5.8173911613710523], "float_sup_W": 0.068176796341020279, "float_argsup": 1.8092600000000001, "sup_W_certified_upper": 0.068186796341020289, "T": 14, "tail_upper": 0.0009904781630398166, "intervals_accepted": 2010, "evaluations": 3740, "min_interval_width": 2.4414062500000001e-05, "least_slack": [1.814697265625, 1.81474609375, 1.7687833966560146e-09], "lower_bound_total": 4.7264024199147272, "lower_bound_per_dim": 0.5908003024893409, "ok": true, "seconds": 32.809},
+"k16_p15": {"p": 15, "K": 16, "knots_file": "results/numerics/k16_family/dual_bound/dual_p15_K16_lambda.txt", "knot_spacing": "1/10", "knots": 101, "lambda_max_upper": 86.508712705915471, "mean_lambda": [12.813925071287368, 12.81392507128737], "float_sup_W": 0.08583003573263244, "float_argsup": 1.8866099999999999, "sup_W_certified_upper": 0.08584003573263245, "T": 16, "tail_upper": 0.0069280225036622237, "intervals_accepted": 1942, "evaluations": 3564, "min_interval_width": 2.4414062500000001e-05, "least_slack": [1.8924804687500001, 1.892529296875, 8.8311075145810627e-09], "lower_bound_total": 11.440484499565249, "lower_bound_per_dim": 0.76269896663768322, "ok": true, "seconds": 30.313, "lower_bound_per_dim_p16_by_projection": 0.77753028122282808},
+"arb_precision_bits": 96,
+"all_checks_pass": true,
+"seconds": 63.122,
+"environment": {
+  "utc": "2026-12-07T13:52:21+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64",
+  "cpu_affinity": [47],
+  "loadavg": [23.02, 27.74, 22.81],
+  "flint": "3.5.0",
+  "flint_headers": "3.5.0",
+  "gmp": "6.3.0",
+  "mpfr": "4.2.2",
+  "compiler": "16.2.0",
+  "git_revision": "b384fbf2b74e0aeb7e76388d5557c194a4fac21f",
+  "git_dirty": false,
+  "argv": ["../../build/certified/cap_dual_certified", "k16_p8", "k16_p15", "--root", "../..", "--prec", "96", "--out", "../../results/certified/certified_cap_dual_k16.json"],
+  "arb_precision_bits": 96,
+  "threads": 1,
+  "wall_seconds": 63.122,
+  "cpu_seconds": 63.126
+}
+}

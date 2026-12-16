@@ -1,0 +1,28 @@
+{
+"statement": "If all_checks_pass: on the box B1 = C0 +- 1/1280, C0 = (-2.003005, -0.956348, 0.891481, 1.745572, 0.660397), the sixteen points of T3S1 are distinct and the Hessian of the distortion in the five parameters is positive definite, and the image of the critical point of the planar family lies in the interior of B1.",
+"inner_div": 64, "sub_boxes": 32768, "sub_boxes_not_shown_positive_definite": 0, "cholesky_pivots_lower_min": 0.045478405998505583,
+"critical_point_image_in_B1": true, "critical_point_image_distance_upper": 8.1990204295969963e-07,
+"edge_rule": {"n": 8, "tol": 1e-10},
+"optimum_file": "../../results/certified/certified_planar_optimum.json",
+"all_checks_pass": true,
+"arb_precision_bits": 128,
+"seconds": 83.608,
+"environment": {
+  "utc": "2026-12-07T16:28:20+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64",
+  "cpu_affinity": [24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47],
+  "loadavg": [25.34, 24.10, 23.86],
+  "flint": "3.5.0",
+  "flint_headers": "3.5.0",
+  "gmp": "6.3.0",
+  "mpfr": "4.2.2",
+  "compiler": "16.2.0",
+  "git_revision": "b384fbf2b74e0aeb7e76388d5557c194a4fac21f",
+  "git_dirty": false,
+  "argv": ["../../build/certified/planar_inner_hessian", "--optimum", "../../results/certified/certified_planar_optimum.json", "--threads", "24", "--out", "../../results/certified/certified_planar_inner_hessian.json"],
+  "arb_precision_bits": 128,
+  "threads": 24,
+  "wall_seconds": 83.608,
+  "cpu_seconds": 1992.066
+}
+}

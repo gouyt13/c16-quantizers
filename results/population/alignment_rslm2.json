@@ -1,0 +1,56 @@
+{
+ "environment": {
+  "time_utc": "2026-11-08T16:00:23Z",
+  "git_revision": "1e94717c60af257e6cf7b279f50967782a4eeb48",
+  "git_dirty": false,
+  "cpu": "Intel(R) Xeon(R) Gold 6418H",
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "loadavg": [
+   1.93798828125,
+   1.70166015625,
+   5.076171875
+  ],
+  "argv": [
+   "experiments/population/alignment.py"
+  ]
+ },
+ "experiment": "alignment_rslm2",
+ "result": {
+  "perm": [
+   4,
+   1,
+   8,
+   9,
+   7,
+   13,
+   0,
+   14,
+   12,
+   2,
+   5,
+   10,
+   15,
+   3,
+   11,
+   6
+  ],
+  "Q": [
+   [
+    0.9980108202465875,
+    0.06304286375739669
+   ],
+   [
+    -0.06304286375739672,
+    0.9980108202465875
+   ]
+  ],
+  "scale": 0.9989764274109795,
+  "rel_frobenius_error": 0.0556454450204074,
+  "rms_codeword_error": 0.08587163228596394,
+  "max_codeword_error": 0.1327058782108778,
+  "starts": 1024,
+  "seed": 20261106
+ }
+}

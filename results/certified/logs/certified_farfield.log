@@ -1,0 +1,11 @@
+  sup_gain A: refine 6 intervals, best lower 1.893667
+  sup_gain A: refine 6 intervals, best lower 1.894695
+  sup_gain A: refine 4 intervals, best lower 1.894865
+  sup_gain A: refine 0 intervals, best lower 1.894949
+A 1.8964850997865097 1.8949488453058472 small 0.239365 large 0.120248
+  sup_gain P: refine 6 intervals, best lower 2.191919
+  sup_gain P: refine 6 intervals, best lower 2.198147
+  sup_gain P: refine 4 intervals, best lower 2.199242
+  sup_gain P: refine 0 intervals, best lower 2.199270
+P 2.2009203293984463 2.1992701592507196 small 0.359048 large 0.180372
+window a (0.086093, 3.950000) b (0.095659, 3.850000); checks 1 1 1 1; 1248.1 s

@@ -1,0 +1,4 @@
+radial rule mass 1.0  E R^2 4.0
+local maxima of H(a): [(np.float64(0.2975), np.float64(0.0388)), (np.float64(1.715), np.float64(0.038812))]
+sup_a H = 0.03881195 at a = 1.71578;  dual bound (fine radial rule) = 0.334781
+RESULT {"sup_H": 0.03881195020581163, "argsup_norm": 1.7157791875468318, "dual_lower_bound": 0.33478112793295833}

@@ -1,0 +1,120 @@
+{
+ "rows": [
+  {
+   "p": 1,
+   "code": "16-level Lloyd-Max",
+   "D": 0.009501008008192091,
+   "rate": 4.0,
+   "shannon": 0.00390625,
+   "gap_db": 3.8600964946090945,
+   "baseline": null,
+   "baseline_D": null,
+   "gain_over_baseline": null
+  },
+  {
+   "p": 2,
+   "code": "C16-2D (certified enclosure)",
+   "D": 0.1075983027379577,
+   "enclosure": [
+    0.10759830273644859,
+    0.1075983027394668
+   ],
+   "rate": 2.0,
+   "shannon": 0.0625,
+   "gap_db": 2.359254034532756,
+   "baseline": "4-level Lloyd-Max",
+   "baseline_D": 0.11748184782932869,
+   "gain_over_baseline": 0.08412827406093637
+  },
+  {
+   "p": 4,
+   "code": "C16-4D (certified enclosure)",
+   "D": 0.3415635450846737,
+   "enclosure": [
+    0.34156354507833125,
+    0.3415635450910161
+   ],
+   "rate": 1.0,
+   "shannon": 0.25,
+   "gap_db": 1.3553150377404477,
+   "baseline": "sign codes on a fraction R of coordinates",
+   "baseline_D": 0.3633802276324186,
+   "gain_over_baseline": 0.060038166330320664
+  },
+  {
+   "p": 8,
+   "code": "cross-polytope",
+   "D": 0.6024502331911112,
+   "radius": 1.7833670778813626,
+   "rate": 0.5,
+   "shannon": 0.5,
+   "gap_db": 0.8095117248238508,
+   "baseline": "sign codes on a fraction R of coordinates",
+   "baseline_D": 0.6816901138162093,
+   "gain_over_baseline": 0.11624032536059614
+  },
+  {
+   "p": 15,
+   "code": "regular simplex",
+   "D": 0.7782239573089001,
+   "radius": 1.823908067959155,
+   "rate": 0.26666666666666666,
+   "shannon": 0.690956439983888,
+   "gap_db": 0.5165392727379428,
+   "baseline": "sign codes on a fraction R of coordinates",
+   "baseline_D": 0.830234727368645,
+   "gain_over_baseline": 0.06264586188123977
+  },
+  {
+   "p": 16,
+   "code": "regular simplex, one direction not coded",
+   "D": 0.7920849599770938,
+   "radius": 1.823908067959155,
+   "rate": 0.25,
+   "shannon": 0.7071067811865476,
+   "gap_db": 0.49286764863808336,
+   "baseline": "sign codes on a fraction R of coordinates",
+   "baseline_D": 0.8408450569081046,
+   "gain_over_baseline": 0.05798939594211083
+  }
+ ],
+ "environment": {
+  "float_mode": {
+   "subnormals_preserved": true,
+   "round_to_nearest_even": true
+  },
+  "utc": "2026-11-14T01:39:33+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "cpu_affinity": [
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95
+  ],
+  "loadavg": [
+   15.1162109375,
+   11.40673828125,
+   9.69189453125
+  ],
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "git_revision": "9281d8d7db9faec5a108f694d8db05cb703af9f8",
+  "git_dirty": false,
+  "argv": [
+   "rates.py"
+  ]
+ }
+}

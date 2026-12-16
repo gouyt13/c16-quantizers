@@ -1,0 +1,496 @@
+[     0.0s 03:25:58] args {'D': 0, 'n_train': 2097152, 'n_eval': 4194304, 'reps': 12, 'rand_reps': 400, 'max_pass': 3000, 'tol': 1e-08, 'omega': 1.8, 'workers': 20, 'cl_df': 2e-05, 'cl_fp': 0.06, 'polish': 80, 'fresh_chunks': 32768, 'fresh_chunk': 65536, 'seed': 20261107, 'rho': None, 'gamma': None, 'hop_k': 12, 'hop_m': 48, 'fresh_threads': None, 'no_final_medium': False, 'tag': None}
+[     0.4s 03:25:58] samples ready 0.4s
+[    25.4s 03:26:23] starts 5060 families 90
+[    50.1s 03:26:48] restart done 100/5060  best f_eval 0.34151673  capped 0  mean passes 195  4.05 starts/s
+[    74.5s 03:27:12] restart done 200/5060  best f_eval 0.34146082  capped 0  mean passes 195  4.07 starts/s
+[   101.1s 03:27:39] restart done 300/5060  best f_eval 0.34146082  capped 0  mean passes 207  3.96 starts/s
+[   125.6s 03:28:03] restart done 400/5060  best f_eval 0.34146082  capped 0  mean passes 210  3.99 starts/s
+[   148.2s 03:28:26] restart done 500/5060  best f_eval 0.34146082  capped 0  mean passes 207  4.07 starts/s
+[   173.8s 03:28:51] restart done 600/5060  best f_eval 0.34146082  capped 0  mean passes 206  4.04 starts/s
+[   198.4s 03:29:16] restart done 700/5060  best f_eval 0.34146082  capped 0  mean passes 208  4.05 starts/s
+[   219.2s 03:29:37] restart done 800/5060  best f_eval 0.34146082  capped 0  mean passes 206  4.13 starts/s
+[   245.3s 03:30:03] restart done 900/5060  best f_eval 0.34146082  capped 0  mean passes 206  4.09 starts/s
+[   267.0s 03:30:25] restart done 1000/5060  best f_eval 0.34146082  capped 0  mean passes 205  4.14 starts/s
+[   287.5s 03:30:45] restart done 1100/5060  best f_eval 0.34146082  capped 0  mean passes 202  4.20 starts/s
+[   310.8s 03:31:08] restart done 1200/5060  best f_eval 0.34146082  capped 0  mean passes 203  4.21 starts/s
+[   335.0s 03:31:33] restart done 1300/5060  best f_eval 0.34146082  capped 0  mean passes 203  4.20 starts/s
+[   358.7s 03:31:56] restart done 1400/5060  best f_eval 0.34143672  capped 0  mean passes 202  4.20 starts/s
+[   383.4s 03:32:21] restart done 1500/5060  best f_eval 0.34143672  capped 0  mean passes 203  4.19 starts/s
+[   406.1s 03:32:44] restart done 1600/5060  best f_eval 0.34143672  capped 0  mean passes 203  4.20 starts/s
+[   428.2s 03:33:06] restart done 1700/5060  best f_eval 0.34143672  capped 0  mean passes 203  4.22 starts/s
+[   454.8s 03:33:32] restart done 1800/5060  best f_eval 0.34143672  capped 0  mean passes 204  4.19 starts/s
+[   482.8s 03:34:00] restart done 1900/5060  best f_eval 0.34143672  capped 0  mean passes 205  4.15 starts/s
+[   508.3s 03:34:26] restart done 2000/5060  best f_eval 0.34143672  capped 0  mean passes 207  4.14 starts/s
+[   533.5s 03:34:51] restart done 2100/5060  best f_eval 0.34143672  capped 0  mean passes 207  4.13 starts/s
+[   555.0s 03:35:13] restart done 2200/5060  best f_eval 0.34143672  capped 0  mean passes 207  4.15 starts/s
+[   579.4s 03:35:37] restart done 2300/5060  best f_eval 0.34143672  capped 0  mean passes 206  4.15 starts/s
+[   605.2s 03:36:03] restart done 2400/5060  best f_eval 0.34143672  capped 0  mean passes 207  4.14 starts/s
+[   628.6s 03:36:26] restart done 2500/5060  best f_eval 0.34143672  capped 0  mean passes 207  4.14 starts/s
+[   652.6s 03:36:50] restart done 2600/5060  best f_eval 0.34143672  capped 0  mean passes 207  4.15 starts/s
+[   678.8s 03:37:16] restart done 2700/5060  best f_eval 0.34143672  capped 0  mean passes 208  4.13 starts/s
+[   702.8s 03:37:40] restart done 2800/5060  best f_eval 0.34143672  capped 0  mean passes 207  4.13 starts/s
+[   724.7s 03:38:02] restart done 2900/5060  best f_eval 0.34143672  capped 0  mean passes 207  4.15 starts/s
+[   742.9s 03:38:21] restart done 3000/5060  best f_eval 0.34143672  capped 0  mean passes 206  4.18 starts/s
+[   761.6s 03:38:39] restart done 3100/5060  best f_eval 0.34143672  capped 0  mean passes 204  4.21 starts/s
+[   780.5s 03:38:58] restart done 3200/5060  best f_eval 0.34143672  capped 0  mean passes 203  4.24 starts/s
+[   792.0s 03:39:10] restart done 3300/5060  best f_eval 0.34143672  capped 0  mean passes 200  4.30 starts/s
+[   801.9s 03:39:19] restart done 3400/5060  best f_eval 0.34143672  capped 0  mean passes 196  4.38 starts/s
+[   811.6s 03:39:29] restart done 3500/5060  best f_eval 0.34143672  capped 0  mean passes 193  4.45 starts/s
+[   821.9s 03:39:39] restart done 3600/5060  best f_eval 0.34143672  capped 0  mean passes 190  4.52 starts/s
+[   834.8s 03:39:52] restart done 3700/5060  best f_eval 0.34143672  capped 0  mean passes 188  4.57 starts/s
+[   850.4s 03:40:08] restart done 3800/5060  best f_eval 0.34143672  capped 0  mean passes 187  4.61 starts/s
+[   866.6s 03:40:24] restart done 3900/5060  best f_eval 0.34143672  capped 0  mean passes 185  4.64 starts/s
+[   895.1s 03:40:53] restart done 4000/5060  best f_eval 0.34143672  capped 0  mean passes 187  4.60 starts/s
+[   919.8s 03:41:17] restart done 4100/5060  best f_eval 0.34143672  capped 0  mean passes 187  4.58 starts/s
+[   950.7s 03:41:48] restart done 4200/5060  best f_eval 0.34143672  capped 0  mean passes 189  4.54 starts/s
+[   981.7s 03:42:19] restart done 4300/5060  best f_eval 0.34143672  capped 0  mean passes 190  4.50 starts/s
+[  1003.7s 03:42:41] restart done 4400/5060  best f_eval 0.34143672  capped 0  mean passes 191  4.50 starts/s
+[  1025.2s 03:43:03] restart done 4500/5060  best f_eval 0.34143672  capped 0  mean passes 191  4.50 starts/s
+[  1040.2s 03:43:18] restart done 4600/5060  best f_eval 0.34143672  capped 0  mean passes 190  4.53 starts/s
+[  1057.2s 03:43:35] restart done 4700/5060  best f_eval 0.34143672  capped 0  mean passes 189  4.56 starts/s
+[  1073.3s 03:43:51] restart done 4800/5060  best f_eval 0.34143672  capped 0  mean passes 188  4.58 starts/s
+[  1099.7s 03:44:17] restart done 4900/5060  best f_eval 0.34143672  capped 0  mean passes 188  4.56 starts/s
+[  1120.9s 03:44:39] restart done 5000/5060  best f_eval 0.34143672  capped 0  mean passes 189  4.56 starts/s
+[  1129.2s 03:44:47] restart done 5060/5060  best f_eval 0.34143672  capped 0  mean passes 188  4.58 starts/s
+[  1129.4s 03:44:47] hop phase: 576 starts around 12 phase-1 clusters
+[  1146.4s 03:45:04] hop done 100/576  best f_eval 0.34141645  capped 0  mean passes 132  5.87 starts/s
+[  1161.6s 03:45:19] hop done 200/576  best f_eval 0.34141645  capped 0  mean passes 132  6.22 starts/s
+[  1176.0s 03:45:34] hop done 300/576  best f_eval 0.34141645  capped 0  mean passes 129  6.44 starts/s
+[  1191.4s 03:45:49] hop done 400/576  best f_eval 0.34141645  capped 0  mean passes 128  6.45 starts/s
+[  1206.3s 03:46:04] hop done 500/576  best f_eval 0.34141645  capped 0  mean passes 129  6.50 starts/s
+[  1222.9s 03:46:21] hop done 576/576  best f_eval 0.34141645  capped 0  mean passes 131  6.16 starts/s
+[  1223.1s 03:46:21] clusters 244 C16 ref f_eval 0.341556914628237
+[  1223.1s 03:46:21] cluster 0 size 7 f_eval 0.34141645 (C16 -1.40e-04) rms-to-C16 0.0180 capped 0
+[  1223.1s 03:46:21] cluster 1 size 25 f_eval 0.34143672 (C16 -1.20e-04) rms-to-C16 0.0116 capped 0
+[  1223.2s 03:46:21] cluster 2 size 49 f_eval 0.34145692 (C16 -1.00e-04) rms-to-C16 0.0122 capped 0
+[  1223.2s 03:46:21] cluster 3 size 70 f_eval 0.34147706 (C16 -7.99e-05) rms-to-C16 0.0164 capped 0
+[  1223.2s 03:46:21] cluster 4 size 88 f_eval 0.34149770 (C16 -5.92e-05) rms-to-C16 0.0263 capped 0
+[  1223.2s 03:46:21] cluster 5 size 166 f_eval 0.34151785 (C16 -3.91e-05) rms-to-C16 0.0140 capped 0
+[  1223.2s 03:46:21] cluster 6 size 311 f_eval 0.34153794 (C16 -1.90e-05) rms-to-C16 0.0203 capped 0
+[  1223.2s 03:46:21] cluster 7 size 871 f_eval 0.34155795 (C16 +1.03e-06) rms-to-C16 0.0188 capped 0
+[  1223.2s 03:46:21] cluster 8 size 471 f_eval 0.34157811 (C16 +2.12e-05) rms-to-C16 0.0166 capped 0
+[  1223.2s 03:46:21] cluster 9 size 482 f_eval 0.34159813 (C16 +4.12e-05) rms-to-C16 0.0107 capped 0
+[  1223.2s 03:46:21] cluster 10 size 89 f_eval 0.34160240 (C16 +4.55e-05) rms-to-C16 0.0317 capped 0
+[  1223.3s 03:46:21] cluster 11 size 361 f_eval 0.34162018 (C16 +6.33e-05) rms-to-C16 0.0104 capped 0
+[  1223.3s 03:46:21] cluster 12 size 63 f_eval 0.34162347 (C16 +6.66e-05) rms-to-C16 0.0338 capped 0
+[  1223.3s 03:46:21] cluster 13 size 320 f_eval 0.34164114 (C16 +8.42e-05) rms-to-C16 0.0120 capped 0
+[  1223.3s 03:46:21] cluster 14 size 334 f_eval 0.34166116 (C16 +1.04e-04) rms-to-C16 0.0116 capped 0
+[  1223.3s 03:46:21] cluster 15 size 216 f_eval 0.34168118 (C16 +1.24e-04) rms-to-C16 0.0133 capped 0
+[  1223.3s 03:46:21] cluster 16 size 133 f_eval 0.34170140 (C16 +1.44e-04) rms-to-C16 0.0147 capped 0
+[  1223.3s 03:46:21] cluster 17 size 87 f_eval 0.34172142 (C16 +1.65e-04) rms-to-C16 0.0125 capped 0
+[  1223.3s 03:46:21] cluster 18 size 42 f_eval 0.34174195 (C16 +1.85e-04) rms-to-C16 0.0186 capped 0
+[  1223.3s 03:46:21] cluster 19 size 1 f_eval 0.34175190 (C16 +1.95e-04) rms-to-C16 0.1886 capped 0
+[  1223.4s 03:46:21] cluster 20 size 21 f_eval 0.34176221 (C16 +2.05e-04) rms-to-C16 0.0161 capped 0
+[  1223.4s 03:46:21] cluster 21 size 3 f_eval 0.34179142 (C16 +2.35e-04) rms-to-C16 0.0260 capped 0
+[  1223.4s 03:46:21] cluster 22 size 5 f_eval 0.34181460 (C16 +2.58e-04) rms-to-C16 0.0248 capped 0
+[  1223.4s 03:46:21] cluster 23 size 1 f_eval 0.34185924 (C16 +3.02e-04) rms-to-C16 0.0171 capped 0
+[  1223.4s 03:46:21] cluster 24 size 4 f_eval 0.34465495 (C16 +3.10e-03) rms-to-C16 0.6099 capped 0
+[  1223.4s 03:46:21] cluster 25 size 4 f_eval 0.34467974 (C16 +3.12e-03) rms-to-C16 0.6099 capped 0
+[  1223.4s 03:46:21] cluster 26 size 7 f_eval 0.34470180 (C16 +3.14e-03) rms-to-C16 0.6132 capped 0
+[  1223.4s 03:46:21] cluster 27 size 8 f_eval 0.34472196 (C16 +3.17e-03) rms-to-C16 0.6119 capped 0
+[  1223.4s 03:46:21] cluster 28 size 7 f_eval 0.34474314 (C16 +3.19e-03) rms-to-C16 0.6103 capped 0
+[  1223.5s 03:46:21] cluster 29 size 13 f_eval 0.34476584 (C16 +3.21e-03) rms-to-C16 0.6126 capped 0
+[  1223.5s 03:46:21] cluster 30 size 8 f_eval 0.34478765 (C16 +3.23e-03) rms-to-C16 0.6146 capped 0
+[  1223.5s 03:46:21] cluster 31 size 7 f_eval 0.34480804 (C16 +3.25e-03) rms-to-C16 0.6084 capped 0
+[  1223.5s 03:46:21] cluster 32 size 3 f_eval 0.34483037 (C16 +3.27e-03) rms-to-C16 0.6097 capped 0
+[  1223.5s 03:46:21] cluster 33 size 1 f_eval 0.34485850 (C16 +3.30e-03) rms-to-C16 0.6054 capped 0
+[  1223.5s 03:46:21] cluster 34 size 2 f_eval 0.34487425 (C16 +3.32e-03) rms-to-C16 0.6098 capped 0
+[  1223.5s 03:46:21] cluster 35 size 1 f_eval 0.34489559 (C16 +3.34e-03) rms-to-C16 0.6069 capped 0
+[  1223.5s 03:46:21] cluster 36 size 5 f_eval 0.34570390 (C16 +4.15e-03) rms-to-C16 0.5135 capped 0
+[  1223.6s 03:46:21] cluster 37 size 8 f_eval 0.34573446 (C16 +4.18e-03) rms-to-C16 0.5221 capped 0
+[  1223.6s 03:46:21] cluster 38 size 2 f_eval 0.34573542 (C16 +4.18e-03) rms-to-C16 0.5249 capped 0
+[  1223.6s 03:46:21] cluster 39 size 11 f_eval 0.34574344 (C16 +4.19e-03) rms-to-C16 0.5143 capped 0
+[  1223.6s 03:46:21] cluster 40 size 8 f_eval 0.34575669 (C16 +4.20e-03) rms-to-C16 0.5262 capped 0
+[  1223.6s 03:46:21] cluster 41 size 22 f_eval 0.34576488 (C16 +4.21e-03) rms-to-C16 0.5155 capped 0
+[  1223.6s 03:46:21] cluster 42 size 19 f_eval 0.34576906 (C16 +4.21e-03) rms-to-C16 0.5164 capped 0
+[  1223.6s 03:46:21] cluster 43 size 3 f_eval 0.34577466 (C16 +4.22e-03) rms-to-C16 0.5093 capped 0
+[  1223.7s 03:46:21] cluster 44 size 6 f_eval 0.34578119 (C16 +4.22e-03) rms-to-C16 0.5181 capped 0
+[  1223.7s 03:46:21] cluster 45 size 36 f_eval 0.34578936 (C16 +4.23e-03) rms-to-C16 0.5140 capped 0
+[  1223.7s 03:46:21] cluster 46 size 3 f_eval 0.34579315 (C16 +4.24e-03) rms-to-C16 0.5294 capped 0
+[  1223.7s 03:46:21] cluster 47 size 6 f_eval 0.34579461 (C16 +4.24e-03) rms-to-C16 0.5265 capped 0
+[  1223.7s 03:46:21] cluster 48 size 27 f_eval 0.34579843 (C16 +4.24e-03) rms-to-C16 0.5160 capped 0
+[  1223.7s 03:46:21] cluster 49 size 14 f_eval 0.34580389 (C16 +4.25e-03) rms-to-C16 0.5190 capped 0
+[  1223.7s 03:46:21] cluster 50 size 5 f_eval 0.34581118 (C16 +4.25e-03) rms-to-C16 0.5231 capped 0
+[  1223.8s 03:46:21] cluster 51 size 45 f_eval 0.34581137 (C16 +4.25e-03) rms-to-C16 0.5128 capped 0
+[  1223.8s 03:46:21] cluster 52 size 18 f_eval 0.34581702 (C16 +4.26e-03) rms-to-C16 0.5229 capped 0
+[  1223.8s 03:46:21] cluster 53 size 30 f_eval 0.34582427 (C16 +4.27e-03) rms-to-C16 0.5132 capped 0
+[  1223.8s 03:46:21] cluster 54 size 16 f_eval 0.34583162 (C16 +4.27e-03) rms-to-C16 0.5178 capped 0
+[  1223.8s 03:46:21] cluster 55 size 25 f_eval 0.34583185 (C16 +4.27e-03) rms-to-C16 0.5143 capped 0
+[  1223.8s 03:46:21] cluster 56 size 16 f_eval 0.34583716 (C16 +4.28e-03) rms-to-C16 0.5200 capped 0
+[  1223.8s 03:46:21] cluster 57 size 38 f_eval 0.34584293 (C16 +4.29e-03) rms-to-C16 0.5223 capped 0
+[  1223.8s 03:46:21] cluster 58 size 21 f_eval 0.34584616 (C16 +4.29e-03) rms-to-C16 0.5135 capped 0
+[  1223.9s 03:46:21] cluster 59 size 2 f_eval 0.34585175 (C16 +4.29e-03) rms-to-C16 0.5229 capped 0
+[  1223.9s 03:46:22] cluster 60 size 17 f_eval 0.34585289 (C16 +4.30e-03) rms-to-C16 0.5258 capped 0
+[  1223.9s 03:46:22] cluster 61 size 36 f_eval 0.34585883 (C16 +4.30e-03) rms-to-C16 0.5138 capped 0
+[  1223.9s 03:46:22] cluster 62 size 29 f_eval 0.34586744 (C16 +4.31e-03) rms-to-C16 0.5125 capped 0
+[  1223.9s 03:46:22] cluster 63 size 12 f_eval 0.34587110 (C16 +4.31e-03) rms-to-C16 0.5253 capped 0
+[  1223.9s 03:46:22] cluster 64 size 4 f_eval 0.34587595 (C16 +4.32e-03) rms-to-C16 0.5286 capped 0
+[  1223.9s 03:46:22] cluster 65 size 39 f_eval 0.34587869 (C16 +4.32e-03) rms-to-C16 0.5161 capped 0
+[  1224.0s 03:46:22] cluster 66 size 10 f_eval 0.34588196 (C16 +4.33e-03) rms-to-C16 0.5215 capped 0
+[  1224.0s 03:46:22] cluster 67 size 12 f_eval 0.34588560 (C16 +4.33e-03) rms-to-C16 0.5100 capped 0
+[  1224.0s 03:46:22] cluster 68 size 2 f_eval 0.34589274 (C16 +4.34e-03) rms-to-C16 0.5272 capped 0
+[  1224.0s 03:46:22] cluster 69 size 46 f_eval 0.34589894 (C16 +4.34e-03) rms-to-C16 0.5151 capped 0
+[  1224.0s 03:46:22] cluster 70 size 7 f_eval 0.34590009 (C16 +4.34e-03) rms-to-C16 0.5279 capped 0
+[  1224.0s 03:46:22] cluster 71 size 9 f_eval 0.34590196 (C16 +4.35e-03) rms-to-C16 0.5211 capped 0
+[  1224.0s 03:46:22] cluster 72 size 12 f_eval 0.34590610 (C16 +4.35e-03) rms-to-C16 0.5129 capped 0
+[  1224.1s 03:46:22] cluster 73 size 11 f_eval 0.34591664 (C16 +4.36e-03) rms-to-C16 0.5203 capped 0
+[  1224.1s 03:46:22] cluster 74 size 2 f_eval 0.34591674 (C16 +4.36e-03) rms-to-C16 0.5191 capped 0
+[  1224.1s 03:46:22] cluster 75 size 21 f_eval 0.34592406 (C16 +4.37e-03) rms-to-C16 0.5186 capped 0
+[  1224.1s 03:46:22] cluster 76 size 9 f_eval 0.34592571 (C16 +4.37e-03) rms-to-C16 0.5231 capped 0
+[  1224.1s 03:46:22] cluster 77 size 8 f_eval 0.34592762 (C16 +4.37e-03) rms-to-C16 0.5113 capped 0
+[  1224.1s 03:46:22] cluster 78 size 3 f_eval 0.34593045 (C16 +4.37e-03) rms-to-C16 0.5226 capped 0
+[  1224.1s 03:46:22] cluster 79 size 9 f_eval 0.34593340 (C16 +4.38e-03) rms-to-C16 0.5133 capped 0
+[  1224.2s 03:46:22] cluster 80 size 5 f_eval 0.34593454 (C16 +4.38e-03) rms-to-C16 0.5329 capped 0
+[  1224.2s 03:46:22] cluster 81 size 5 f_eval 0.34593883 (C16 +4.38e-03) rms-to-C16 0.5198 capped 0
+[  1224.2s 03:46:22] cluster 82 size 4 f_eval 0.34594194 (C16 +4.39e-03) rms-to-C16 0.5146 capped 0
+[  1224.2s 03:46:22] cluster 83 size 5 f_eval 0.34594597 (C16 +4.39e-03) rms-to-C16 0.5222 capped 0
+[  1224.2s 03:46:22] cluster 84 size 6 f_eval 0.34594603 (C16 +4.39e-03) rms-to-C16 0.5196 capped 0
+[  1224.2s 03:46:22] cluster 85 size 3 f_eval 0.34595191 (C16 +4.39e-03) rms-to-C16 0.5334 capped 0
+[  1224.2s 03:46:22] cluster 86 size 1 f_eval 0.34595323 (C16 +4.40e-03) rms-to-C16 0.5415 capped 0
+[  1224.3s 03:46:22] cluster 87 size 7 f_eval 0.34595561 (C16 +4.40e-03) rms-to-C16 0.5283 capped 0
+[  1224.3s 03:46:22] cluster 88 size 2 f_eval 0.34595579 (C16 +4.40e-03) rms-to-C16 0.5205 capped 0
+[  1224.3s 03:46:22] cluster 89 size 8 f_eval 0.34595749 (C16 +4.40e-03) rms-to-C16 0.5118 capped 0
+[  1224.3s 03:46:22] cluster 90 size 2 f_eval 0.34595884 (C16 +4.40e-03) rms-to-C16 0.5334 capped 0
+[  1224.3s 03:46:22] cluster 91 size 6 f_eval 0.34596750 (C16 +4.41e-03) rms-to-C16 0.5144 capped 0
+[  1224.3s 03:46:22] cluster 92 size 4 f_eval 0.34596785 (C16 +4.41e-03) rms-to-C16 0.5199 capped 0
+[  1224.3s 03:46:22] cluster 93 size 5 f_eval 0.34596935 (C16 +4.41e-03) rms-to-C16 0.5278 capped 0
+[  1224.4s 03:46:22] cluster 94 size 7 f_eval 0.34597061 (C16 +4.41e-03) rms-to-C16 0.5273 capped 0
+[  1224.4s 03:46:22] cluster 95 size 2 f_eval 0.34597549 (C16 +4.42e-03) rms-to-C16 0.5139 capped 0
+[  1224.4s 03:46:22] cluster 96 size 4 f_eval 0.34597551 (C16 +4.42e-03) rms-to-C16 0.5250 capped 0
+[  1224.4s 03:46:22] cluster 97 size 11 f_eval 0.34597586 (C16 +4.42e-03) rms-to-C16 0.5281 capped 0
+[  1224.4s 03:46:22] cluster 98 size 2 f_eval 0.34597602 (C16 +4.42e-03) rms-to-C16 0.5205 capped 0
+[  1224.4s 03:46:22] cluster 99 size 2 f_eval 0.34597701 (C16 +4.42e-03) rms-to-C16 0.5201 capped 0
+[  1224.4s 03:46:22] cluster 100 size 6 f_eval 0.34597848 (C16 +4.42e-03) rms-to-C16 0.5276 capped 0
+[  1224.5s 03:46:22] cluster 101 size 2 f_eval 0.34598072 (C16 +4.42e-03) rms-to-C16 0.5213 capped 0
+[  1224.5s 03:46:22] cluster 102 size 7 f_eval 0.34598943 (C16 +4.43e-03) rms-to-C16 0.5271 capped 0
+[  1224.5s 03:46:22] cluster 103 size 3 f_eval 0.34599045 (C16 +4.43e-03) rms-to-C16 0.5220 capped 0
+[  1224.5s 03:46:22] cluster 104 size 22 f_eval 0.34599150 (C16 +4.43e-03) rms-to-C16 0.5251 capped 0
+[  1224.5s 03:46:22] cluster 105 size 2 f_eval 0.34599439 (C16 +4.44e-03) rms-to-C16 0.5216 capped 0
+[  1224.5s 03:46:22] cluster 106 size 10 f_eval 0.34599728 (C16 +4.44e-03) rms-to-C16 0.5295 capped 0
+[  1224.5s 03:46:22] cluster 107 size 3 f_eval 0.34599847 (C16 +4.44e-03) rms-to-C16 0.5194 capped 0
+[  1224.6s 03:46:22] cluster 108 size 7 f_eval 0.34599849 (C16 +4.44e-03) rms-to-C16 0.5311 capped 0
+[  1224.6s 03:46:22] cluster 109 size 5 f_eval 0.34599877 (C16 +4.44e-03) rms-to-C16 0.5270 capped 0
+[  1224.6s 03:46:22] cluster 110 size 1 f_eval 0.34600001 (C16 +4.44e-03) rms-to-C16 0.5276 capped 0
+[  1224.6s 03:46:22] cluster 111 size 4 f_eval 0.34600012 (C16 +4.44e-03) rms-to-C16 0.5333 capped 0
+[  1224.6s 03:46:22] cluster 112 size 3 f_eval 0.34600085 (C16 +4.44e-03) rms-to-C16 0.5253 capped 0
+[  1224.6s 03:46:22] cluster 113 size 4 f_eval 0.34600118 (C16 +4.44e-03) rms-to-C16 0.5260 capped 0
+[  1224.6s 03:46:22] cluster 114 size 1 f_eval 0.34600404 (C16 +4.45e-03) rms-to-C16 0.5132 capped 0
+[  1224.6s 03:46:22] cluster 115 size 1 f_eval 0.34600461 (C16 +4.45e-03) rms-to-C16 0.5196 capped 0
+[  1224.7s 03:46:22] cluster 116 size 3 f_eval 0.34600736 (C16 +4.45e-03) rms-to-C16 0.5146 capped 0
+[  1224.7s 03:46:22] cluster 117 size 6 f_eval 0.34600848 (C16 +4.45e-03) rms-to-C16 0.5211 capped 0
+[  1224.7s 03:46:22] cluster 118 size 14 f_eval 0.34601074 (C16 +4.45e-03) rms-to-C16 0.5312 capped 0
+[  1224.7s 03:46:22] cluster 119 size 13 f_eval 0.34601164 (C16 +4.45e-03) rms-to-C16 0.5192 capped 0
+[  1224.7s 03:46:22] cluster 120 size 5 f_eval 0.34601378 (C16 +4.46e-03) rms-to-C16 0.5189 capped 0
+[  1224.7s 03:46:22] cluster 121 size 14 f_eval 0.34601879 (C16 +4.46e-03) rms-to-C16 0.5304 capped 0
+[  1224.7s 03:46:22] cluster 122 size 3 f_eval 0.34602230 (C16 +4.47e-03) rms-to-C16 0.5119 capped 0
+[  1224.8s 03:46:22] cluster 123 size 2 f_eval 0.34602245 (C16 +4.47e-03) rms-to-C16 0.5090 capped 0
+[  1224.8s 03:46:22] cluster 124 size 1 f_eval 0.34602288 (C16 +4.47e-03) rms-to-C16 0.5104 capped 0
+[  1224.8s 03:46:22] cluster 125 size 4 f_eval 0.34602572 (C16 +4.47e-03) rms-to-C16 0.5219 capped 0
+[  1224.8s 03:46:22] cluster 126 size 1 f_eval 0.34602658 (C16 +4.47e-03) rms-to-C16 0.5214 capped 0
+[  1224.8s 03:46:22] cluster 127 size 5 f_eval 0.34602718 (C16 +4.47e-03) rms-to-C16 0.5275 capped 0
+[  1224.8s 03:46:22] cluster 128 size 3 f_eval 0.34602842 (C16 +4.47e-03) rms-to-C16 0.5213 capped 0
+[  1224.8s 03:46:22] cluster 129 size 1 f_eval 0.34602850 (C16 +4.47e-03) rms-to-C16 0.5284 capped 0
+[  1224.9s 03:46:22] cluster 130 size 5 f_eval 0.34602941 (C16 +4.47e-03) rms-to-C16 0.5260 capped 0
+[  1224.9s 03:46:22] cluster 131 size 5 f_eval 0.34602965 (C16 +4.47e-03) rms-to-C16 0.5292 capped 0
+[  1224.9s 03:46:23] cluster 132 size 4 f_eval 0.34603086 (C16 +4.47e-03) rms-to-C16 0.5272 capped 0
+[  1224.9s 03:46:23] cluster 133 size 6 f_eval 0.34603161 (C16 +4.47e-03) rms-to-C16 0.5287 capped 0
+[  1224.9s 03:46:23] cluster 134 size 3 f_eval 0.34603258 (C16 +4.48e-03) rms-to-C16 0.5260 capped 0
+[  1224.9s 03:46:23] cluster 135 size 9 f_eval 0.34603822 (C16 +4.48e-03) rms-to-C16 0.5233 capped 0
+[  1224.9s 03:46:23] cluster 136 size 15 f_eval 0.34603892 (C16 +4.48e-03) rms-to-C16 0.5307 capped 0
+[  1225.0s 03:46:23] cluster 137 size 3 f_eval 0.34603979 (C16 +4.48e-03) rms-to-C16 0.5197 capped 0
+[  1225.0s 03:46:23] cluster 138 size 3 f_eval 0.34604011 (C16 +4.48e-03) rms-to-C16 0.5202 capped 0
+[  1225.0s 03:46:23] cluster 139 size 4 f_eval 0.34604083 (C16 +4.48e-03) rms-to-C16 0.5180 capped 0
+[  1225.0s 03:46:23] cluster 140 size 5 f_eval 0.34604109 (C16 +4.48e-03) rms-to-C16 0.5233 capped 0
+[  1225.0s 03:46:23] cluster 141 size 4 f_eval 0.34604142 (C16 +4.48e-03) rms-to-C16 0.5308 capped 0
+[  1225.0s 03:46:23] cluster 142 size 1 f_eval 0.34604679 (C16 +4.49e-03) rms-to-C16 0.5181 capped 0
+[  1225.0s 03:46:23] cluster 143 size 5 f_eval 0.34604862 (C16 +4.49e-03) rms-to-C16 0.5210 capped 0
+[  1225.1s 03:46:23] cluster 144 size 2 f_eval 0.34604869 (C16 +4.49e-03) rms-to-C16 0.5165 capped 0
+[  1225.1s 03:46:23] cluster 145 size 7 f_eval 0.34604968 (C16 +4.49e-03) rms-to-C16 0.5317 capped 0
+[  1225.1s 03:46:23] cluster 146 size 3 f_eval 0.34605106 (C16 +4.49e-03) rms-to-C16 0.5208 capped 0
+[  1225.1s 03:46:23] cluster 147 size 3 f_eval 0.34605161 (C16 +4.49e-03) rms-to-C16 0.5203 capped 0
+[  1225.1s 03:46:23] cluster 148 size 8 f_eval 0.34605219 (C16 +4.50e-03) rms-to-C16 0.5253 capped 0
+[  1225.1s 03:46:23] cluster 149 size 4 f_eval 0.34605261 (C16 +4.50e-03) rms-to-C16 0.5127 capped 0
+[  1225.1s 03:46:23] cluster 150 size 10 f_eval 0.34605376 (C16 +4.50e-03) rms-to-C16 0.5304 capped 0
+[  1225.2s 03:46:23] cluster 151 size 2 f_eval 0.34605461 (C16 +4.50e-03) rms-to-C16 0.5175 capped 0
+[  1225.2s 03:46:23] cluster 152 size 3 f_eval 0.34605943 (C16 +4.50e-03) rms-to-C16 0.5206 capped 0
+[  1225.2s 03:46:23] cluster 153 size 9 f_eval 0.34606041 (C16 +4.50e-03) rms-to-C16 0.5218 capped 0
+[  1225.2s 03:46:23] cluster 154 size 9 f_eval 0.34606044 (C16 +4.50e-03) rms-to-C16 0.5237 capped 0
+[  1225.2s 03:46:23] cluster 155 size 2 f_eval 0.34606081 (C16 +4.50e-03) rms-to-C16 0.5311 capped 0
+[  1225.2s 03:46:23] cluster 156 size 3 f_eval 0.34606086 (C16 +4.50e-03) rms-to-C16 0.5271 capped 0
+[  1225.2s 03:46:23] cluster 157 size 5 f_eval 0.34606125 (C16 +4.50e-03) rms-to-C16 0.5214 capped 0
+[  1225.2s 03:46:23] cluster 158 size 8 f_eval 0.34606145 (C16 +4.50e-03) rms-to-C16 0.5260 capped 0
+[  1225.3s 03:46:23] cluster 159 size 4 f_eval 0.34606163 (C16 +4.50e-03) rms-to-C16 0.5300 capped 0
+[  1225.3s 03:46:23] cluster 160 size 10 f_eval 0.34606310 (C16 +4.51e-03) rms-to-C16 0.5293 capped 0
+[  1225.3s 03:46:23] cluster 161 size 4 f_eval 0.34606444 (C16 +4.51e-03) rms-to-C16 0.5178 capped 0
+[  1225.3s 03:46:23] cluster 162 size 3 f_eval 0.34606711 (C16 +4.51e-03) rms-to-C16 0.5264 capped 0
+[  1225.3s 03:46:23] cluster 163 size 2 f_eval 0.34606911 (C16 +4.51e-03) rms-to-C16 0.5172 capped 0
+[  1225.3s 03:46:23] cluster 164 size 7 f_eval 0.34607045 (C16 +4.51e-03) rms-to-C16 0.5277 capped 0
+[  1225.3s 03:46:23] cluster 165 size 2 f_eval 0.34607252 (C16 +4.52e-03) rms-to-C16 0.5292 capped 0
+[  1225.4s 03:46:23] cluster 166 size 2 f_eval 0.34607435 (C16 +4.52e-03) rms-to-C16 0.5149 capped 0
+[  1225.4s 03:46:23] cluster 167 size 4 f_eval 0.34607516 (C16 +4.52e-03) rms-to-C16 0.5201 capped 0
+[  1225.4s 03:46:23] cluster 168 size 4 f_eval 0.34607557 (C16 +4.52e-03) rms-to-C16 0.5265 capped 0
+[  1225.4s 03:46:23] cluster 169 size 5 f_eval 0.34607681 (C16 +4.52e-03) rms-to-C16 0.5221 capped 0
+[  1225.4s 03:46:23] cluster 170 size 4 f_eval 0.34607861 (C16 +4.52e-03) rms-to-C16 0.5254 capped 0
+[  1225.4s 03:46:23] cluster 171 size 9 f_eval 0.34607934 (C16 +4.52e-03) rms-to-C16 0.5200 capped 0
+[  1225.4s 03:46:23] cluster 172 size 5 f_eval 0.34607979 (C16 +4.52e-03) rms-to-C16 0.5286 capped 0
+[  1225.5s 03:46:23] cluster 173 size 7 f_eval 0.34608038 (C16 +4.52e-03) rms-to-C16 0.5258 capped 0
+[  1225.5s 03:46:23] cluster 174 size 6 f_eval 0.34608130 (C16 +4.52e-03) rms-to-C16 0.5179 capped 0
+[  1225.5s 03:46:23] cluster 175 size 4 f_eval 0.34608203 (C16 +4.53e-03) rms-to-C16 0.5234 capped 0
+[  1225.5s 03:46:23] cluster 176 size 3 f_eval 0.34608283 (C16 +4.53e-03) rms-to-C16 0.5309 capped 0
+[  1225.5s 03:46:23] cluster 177 size 3 f_eval 0.34608302 (C16 +4.53e-03) rms-to-C16 0.5181 capped 0
+[  1225.5s 03:46:23] cluster 178 size 6 f_eval 0.34608351 (C16 +4.53e-03) rms-to-C16 0.5262 capped 0
+[  1225.5s 03:46:23] cluster 179 size 9 f_eval 0.34608437 (C16 +4.53e-03) rms-to-C16 0.5216 capped 0
+[  1225.5s 03:46:23] cluster 180 size 7 f_eval 0.34608568 (C16 +4.53e-03) rms-to-C16 0.5203 capped 0
+[  1225.6s 03:46:23] cluster 181 size 7 f_eval 0.34608744 (C16 +4.53e-03) rms-to-C16 0.5284 capped 0
+[  1225.6s 03:46:23] cluster 182 size 3 f_eval 0.34609069 (C16 +4.53e-03) rms-to-C16 0.5205 capped 0
+[  1225.6s 03:46:23] cluster 183 size 9 f_eval 0.34609897 (C16 +4.54e-03) rms-to-C16 0.5207 capped 0
+[  1225.6s 03:46:23] cluster 184 size 5 f_eval 0.34609935 (C16 +4.54e-03) rms-to-C16 0.5238 capped 0
+[  1225.6s 03:46:23] cluster 185 size 4 f_eval 0.34609993 (C16 +4.54e-03) rms-to-C16 0.5213 capped 0
+[  1225.6s 03:46:23] cluster 186 size 5 f_eval 0.34610083 (C16 +4.54e-03) rms-to-C16 0.5261 capped 0
+[  1225.6s 03:46:23] cluster 187 size 3 f_eval 0.34610366 (C16 +4.55e-03) rms-to-C16 0.5236 capped 0
+[  1225.7s 03:46:23] cluster 188 size 1 f_eval 0.34610404 (C16 +4.55e-03) rms-to-C16 0.5252 capped 0
+[  1225.7s 03:46:23] cluster 189 size 1 f_eval 0.34610532 (C16 +4.55e-03) rms-to-C16 0.5265 capped 0
+[  1225.7s 03:46:23] cluster 190 size 5 f_eval 0.34610739 (C16 +4.55e-03) rms-to-C16 0.5218 capped 0
+[  1225.7s 03:46:23] cluster 191 size 5 f_eval 0.34610753 (C16 +4.55e-03) rms-to-C16 0.5284 capped 0
+[  1225.7s 03:46:23] cluster 192 size 2 f_eval 0.34610903 (C16 +4.55e-03) rms-to-C16 0.5178 capped 0
+[  1225.7s 03:46:23] cluster 193 size 6 f_eval 0.34610946 (C16 +4.55e-03) rms-to-C16 0.5195 capped 0
+[  1225.7s 03:46:23] cluster 194 size 6 f_eval 0.34611161 (C16 +4.55e-03) rms-to-C16 0.5333 capped 0
+[  1225.8s 03:46:23] cluster 195 size 4 f_eval 0.34611247 (C16 +4.56e-03) rms-to-C16 0.5302 capped 0
+[  1225.8s 03:46:23] cluster 196 size 5 f_eval 0.34611306 (C16 +4.56e-03) rms-to-C16 0.5290 capped 0
+[  1225.8s 03:46:23] cluster 197 size 1 f_eval 0.34611335 (C16 +4.56e-03) rms-to-C16 0.5221 capped 0
+[  1225.8s 03:46:23] cluster 198 size 1 f_eval 0.34612019 (C16 +4.56e-03) rms-to-C16 0.5288 capped 0
+[  1225.8s 03:46:23] cluster 199 size 3 f_eval 0.34612098 (C16 +4.56e-03) rms-to-C16 0.5152 capped 0
+[  1225.8s 03:46:23] cluster 200 size 3 f_eval 0.34612102 (C16 +4.56e-03) rms-to-C16 0.5119 capped 0
+[  1225.8s 03:46:23] cluster 201 size 2 f_eval 0.34612117 (C16 +4.56e-03) rms-to-C16 0.5210 capped 0
+[  1225.9s 03:46:23] cluster 202 size 2 f_eval 0.34612345 (C16 +4.57e-03) rms-to-C16 0.5161 capped 0
+[  1225.9s 03:46:23] cluster 203 size 4 f_eval 0.34612382 (C16 +4.57e-03) rms-to-C16 0.5298 capped 0
+[  1225.9s 03:46:24] cluster 204 size 1 f_eval 0.34612407 (C16 +4.57e-03) rms-to-C16 0.5226 capped 0
+[  1225.9s 03:46:24] cluster 205 size 3 f_eval 0.34612549 (C16 +4.57e-03) rms-to-C16 0.5141 capped 0
+[  1225.9s 03:46:24] cluster 206 size 2 f_eval 0.34613366 (C16 +4.58e-03) rms-to-C16 0.5216 capped 0
+[  1225.9s 03:46:24] cluster 207 size 2 f_eval 0.34613417 (C16 +4.58e-03) rms-to-C16 0.5159 capped 0
+[  1225.9s 03:46:24] cluster 208 size 5 f_eval 0.34613528 (C16 +4.58e-03) rms-to-C16 0.5305 capped 0
+[  1226.0s 03:46:24] cluster 209 size 4 f_eval 0.34613574 (C16 +4.58e-03) rms-to-C16 0.5241 capped 0
+[  1226.0s 03:46:24] cluster 210 size 1 f_eval 0.34613654 (C16 +4.58e-03) rms-to-C16 0.5291 capped 0
+[  1226.0s 03:46:24] cluster 211 size 2 f_eval 0.34614287 (C16 +4.59e-03) rms-to-C16 0.5207 capped 0
+[  1226.0s 03:46:24] cluster 212 size 2 f_eval 0.34614401 (C16 +4.59e-03) rms-to-C16 0.5256 capped 0
+[  1226.0s 03:46:24] cluster 213 size 1 f_eval 0.34614491 (C16 +4.59e-03) rms-to-C16 0.5244 capped 0
+[  1226.0s 03:46:24] cluster 214 size 2 f_eval 0.34614498 (C16 +4.59e-03) rms-to-C16 0.5176 capped 0
+[  1226.0s 03:46:24] cluster 215 size 1 f_eval 0.34614942 (C16 +4.59e-03) rms-to-C16 0.5239 capped 0
+[  1226.1s 03:46:24] cluster 216 size 2 f_eval 0.34615565 (C16 +4.60e-03) rms-to-C16 0.5142 capped 0
+[  1226.1s 03:46:24] cluster 217 size 1 f_eval 0.34615671 (C16 +4.60e-03) rms-to-C16 0.5297 capped 0
+[  1226.1s 03:46:24] cluster 218 size 5 f_eval 0.34615980 (C16 +4.60e-03) rms-to-C16 0.5183 capped 0
+[  1226.1s 03:46:24] cluster 219 size 1 f_eval 0.34616087 (C16 +4.60e-03) rms-to-C16 0.5205 capped 0
+[  1226.1s 03:46:24] cluster 220 size 5 f_eval 0.34616159 (C16 +4.60e-03) rms-to-C16 0.5286 capped 0
+[  1226.1s 03:46:24] cluster 221 size 2 f_eval 0.34616629 (C16 +4.61e-03) rms-to-C16 0.5266 capped 0
+[  1226.1s 03:46:24] cluster 222 size 1 f_eval 0.34616690 (C16 +4.61e-03) rms-to-C16 0.5177 capped 0
+[  1226.1s 03:46:24] cluster 223 size 4 f_eval 0.34616871 (C16 +4.61e-03) rms-to-C16 0.5225 capped 0
+[  1226.2s 03:46:24] cluster 224 size 1 f_eval 0.34617023 (C16 +4.61e-03) rms-to-C16 0.5199 capped 0
+[  1226.2s 03:46:24] cluster 225 size 1 f_eval 0.34617071 (C16 +4.61e-03) rms-to-C16 0.5262 capped 0
+[  1226.2s 03:46:24] cluster 226 size 3 f_eval 0.34617578 (C16 +4.62e-03) rms-to-C16 0.5165 capped 0
+[  1226.2s 03:46:24] cluster 227 size 2 f_eval 0.34618255 (C16 +4.63e-03) rms-to-C16 0.5284 capped 0
+[  1226.2s 03:46:24] cluster 228 size 2 f_eval 0.34618452 (C16 +4.63e-03) rms-to-C16 0.5288 capped 0
+[  1226.2s 03:46:24] cluster 229 size 1 f_eval 0.34618765 (C16 +4.63e-03) rms-to-C16 0.5224 capped 0
+[  1226.2s 03:46:24] cluster 230 size 1 f_eval 0.34619441 (C16 +4.64e-03) rms-to-C16 0.5244 capped 0
+[  1226.3s 03:46:24] cluster 231 size 1 f_eval 0.34620783 (C16 +4.65e-03) rms-to-C16 0.5178 capped 0
+[  1226.3s 03:46:24] cluster 232 size 1 f_eval 0.34620913 (C16 +4.65e-03) rms-to-C16 0.5251 capped 0
+[  1226.3s 03:46:24] cluster 233 size 1 f_eval 0.34621147 (C16 +4.65e-03) rms-to-C16 0.5332 capped 0
+[  1226.3s 03:46:24] cluster 234 size 2 f_eval 0.34622063 (C16 +4.66e-03) rms-to-C16 0.5209 capped 0
+[  1226.3s 03:46:24] cluster 235 size 3 f_eval 0.34622614 (C16 +4.67e-03) rms-to-C16 0.5249 capped 0
+[  1226.3s 03:46:24] cluster 236 size 1 f_eval 0.34624626 (C16 +4.69e-03) rms-to-C16 0.5232 capped 0
+[  1226.3s 03:46:24] cluster 237 size 1 f_eval 0.34681897 (C16 +5.26e-03) rms-to-C16 0.5148 capped 0
+[  1226.4s 03:46:24] cluster 238 size 2 f_eval 0.34688025 (C16 +5.32e-03) rms-to-C16 0.5172 capped 0
+[  1226.4s 03:46:24] cluster 239 size 1 f_eval 0.34688832 (C16 +5.33e-03) rms-to-C16 0.5118 capped 0
+[  1226.4s 03:46:24] cluster 240 size 1 f_eval 0.34689347 (C16 +5.34e-03) rms-to-C16 0.5157 capped 0
+[  1226.4s 03:46:24] cluster 241 size 1 f_eval 0.34691789 (C16 +5.36e-03) rms-to-C16 0.5129 capped 0
+[  1226.4s 03:46:24] cluster 242 size 1 f_eval 0.34694173 (C16 +5.38e-03) rms-to-C16 0.5142 capped 0
+[  1226.4s 03:46:24] cluster 243 size 3 f_eval 0.34697192 (C16 +5.42e-03) rms-to-C16 0.5151 capped 0
+[  1226.5s 03:46:24] polishing 150 configurations
+[  1283.6s 03:47:21] polished cluster 4 sample 0 ok True D 0.34156354522527443 grad 2.075842414628326e-10 min-eig 0.0018749070758404386 (57s)
+[  1284.9s 03:47:23] polished cluster 5 sample 0 ok True D 0.3415635450844472 grad 1.7497719939640888e-10 min-eig 0.0018749072163217484 (58s)
+[  1300.8s 03:47:38] polished cluster 4 sample 1 ok True D 0.3415635450651082 grad 7.402495283415078e-11 min-eig 0.001874907758173269 (74s)
+[  1301.3s 03:47:39] polished cluster 6 sample 0 ok True D 0.34156354503709885 grad 3.5817421945028016e-11 min-eig 0.0018749078104714982 (75s)
+[  1301.9s 03:47:40] polished cluster 9 sample 0 ok True D 0.3415635449853245 grad 2.953988442744304e-11 min-eig 0.0018749077240803192 (75s)
+[  1302.3s 03:47:40] polished cluster 7 sample 1 ok True D 0.3415635451614224 grad 5.536534165156981e-11 min-eig 0.001874907755810815 (76s)
+[  1302.6s 03:47:40] polished cluster 0 sample 1 ok True D 0.3415635450573007 grad 7.202107573517358e-11 min-eig 0.0018749077772254484 (76s)
+[  1303.1s 03:47:41] polished cluster 3 sample 0 ok True D 0.3415635449686722 grad 4.6602090242320315e-11 min-eig 0.0018749077003998068 (77s)
+[  1303.3s 03:47:41] polished cluster 0 sample 0 ok True D 0.3415635449540039 grad 3.4863996238587713e-11 min-eig 0.0018749078630825651 (77s)
+[  1303.5s 03:47:41] polished cluster 5 sample 1 ok True D 0.3415635450406046 grad 5.048695836396e-11 min-eig 0.001874907841296145 (77s)
+[  1303.8s 03:47:41] polished cluster 3 sample 1 ok True D 0.3415635453471405 grad 7.573887090411846e-11 min-eig 0.0018749077398146185 (77s)
+[  1303.9s 03:47:41] polished cluster 9 sample 1 ok True D 0.34156354489821206 grad 7.34457807072264e-11 min-eig 0.0018749076140196774 (77s)
+[  1304.0s 03:47:42] polished cluster 1 sample 1 ok True D 0.3415635449761983 grad 1.2245805064425852e-10 min-eig 0.0018749076530048213 (78s)
+[  1304.4s 03:47:42] polished cluster 1 sample 0 ok True D 0.3415635451024498 grad 4.749216688318403e-11 min-eig 0.0018749078347303934 (78s)
+[  1305.0s 03:47:43] polished cluster 2 sample 1 ok True D 0.3415635450065843 grad 1.0192706054179546e-10 min-eig 0.001874907701997678 (78s)
+[  1305.5s 03:47:43] polished cluster 6 sample 1 ok True D 0.3415635451117839 grad 5.4927368209334304e-11 min-eig 0.0018749078013248187 (79s)
+[  1305.8s 03:47:43] polished cluster 2 sample 0 ok True D 0.34156354507124054 grad 1.6089958618931144e-10 min-eig 0.001874907718399743 (79s)
+[  1306.2s 03:47:44] polished cluster 7 sample 0 ok True D 0.3415635450416409 grad 5.2422958335407444e-11 min-eig 0.0018749077155755384 (80s)
+[  1306.7s 03:47:44] polished cluster 8 sample 0 ok True D 0.341563545142742 grad 1.041532953632851e-10 min-eig 0.0018749076595152142 (80s)
+[  1307.0s 03:47:45] polished cluster 8 sample 1 ok True D 0.34156354517339393 grad 3.664552949284028e-11 min-eig 0.001874907768447924 (80s)
+[  1360.4s 03:48:38] polished cluster 10 sample 0 ok True D 0.3415635450505906 grad 2.1739646888230268e-10 min-eig 0.0018749071522299163 (77s)
+[  1378.2s 03:48:56] polished cluster 11 sample 0 ok True D 0.3415635451349328 grad 5.055929720026997e-11 min-eig 0.0018749076813825045 (77s)
+[  1378.8s 03:48:56] polished cluster 12 sample 1 ok True D 0.3415635451925939 grad 1.9357221381355316e-10 min-eig 0.0018749073592072385 (77s)
+[  1379.1s 03:48:57] polished cluster 12 sample 0 ok True D 0.3415635451933482 grad 1.0820937548783327e-10 min-eig 0.0018749078101000871 (77s)
+[  1380.3s 03:48:58] polished cluster 13 sample 1 ok True D 0.34156354515634735 grad 5.7223448202137206e-11 min-eig 0.0018749077880538226 (77s)
+[  1380.6s 03:48:58] polished cluster 16 sample 0 ok True D 0.3415635451532634 grad 7.004375898733706e-11 min-eig 0.0018749077788665382 (77s)
+[  1380.7s 03:48:58] polished cluster 10 sample 1 ok True D 0.34156354502869635 grad 4.4301499968479874e-11 min-eig 0.001874907810657534 (96s)
+[  1381.5s 03:48:59] polished cluster 13 sample 0 ok True D 0.3415635450698505 grad 7.679269026228397e-11 min-eig 0.0018749078031899927 (79s)
+[  1382.1s 03:49:00] polished cluster 15 sample 1 ok True D 0.34156354512798504 grad 2.2460224543933982e-11 min-eig 0.0018749077505345023 (78s)
+[  1382.3s 03:49:00] polished cluster 16 sample 1 ok True D 0.34156354492818347 grad 1.273347781383105e-10 min-eig 0.0018749078347618476 (78s)
+[  1382.3s 03:49:00] polished cluster 17 sample 0 ok True D 0.341563545045064 grad 5.304860370425324e-11 min-eig 0.0018749078530724622 (77s)
+[  1382.5s 03:49:00] polished cluster 14 sample 1 ok True D 0.3415635448278254 grad 1.1393949976221118e-10 min-eig 0.0018749077975301306 (79s)
+[  1382.7s 03:49:00] polished cluster 11 sample 1 ok True D 0.34156354511462644 grad 2.2547880229595307e-11 min-eig 0.0018749077804975313 (81s)
+[  1383.1s 03:49:01] polished cluster 18 sample 0 ok True D 0.3415635451900988 grad 9.296177543027806e-11 min-eig 0.001874907485742077 (77s)
+[  1383.2s 03:49:01] polished cluster 14 sample 0 ok True D 0.3415635450712293 grad 7.856850066378929e-11 min-eig 0.001874907840354561 (80s)
+[  1383.6s 03:49:01] polished cluster 15 sample 0 ok True D 0.34156354491060853 grad 1.323893460136727e-10 min-eig 0.0018749076986420681 (80s)
+[  1384.4s 03:49:02] polished cluster 20 sample 0 ok True D 0.3415635449108298 grad 1.2094028469661344e-10 min-eig 0.0018749075888540355 (77s)
+[  1385.4s 03:49:03] polished cluster 18 sample 1 ok True D 0.34156354487230417 grad 1.7233333596960998e-10 min-eig 0.001874907745856849 (79s)
+[  1385.5s 03:49:03] polished cluster 17 sample 1 ok True D 0.3415635453344059 grad 1.2565584683876807e-10 min-eig 0.0018749077107011048 (80s)
+[  1439.3s 03:49:57] polished cluster 20 sample 1 ok True D 0.3415635450490331 grad 8.703056938313969e-11 min-eig 0.001874907618033822 (79s)
+[  1456.0s 03:50:14] polished cluster 24 sample 0 ok True D 0.34470140980033 grad 1.6145765280306534e-10 min-eig 0.0016842224607050683 (75s)
+[  1456.9s 03:50:15] polished cluster 27 sample 0 ok True D 0.34470140998930093 grad 2.5846564472020717e-11 min-eig 0.0016842225134074036 (74s)
+[  1457.2s 03:50:15] polished cluster 25 sample 0 ok True D 0.3447014098348148 grad 8.557787638252545e-11 min-eig 0.001684222298748696 (76s)
+[  1457.4s 03:50:15] polished cluster 25 sample 1 ok True D 0.34470140975051833 grad 1.338392252928089e-10 min-eig 0.0016842223802054498 (75s)
+[  1458.3s 03:50:16] polished cluster 26 sample 0 ok True D 0.3447014097636535 grad 9.626036252818881e-11 min-eig 0.0016842224726368567 (76s)
+[  1458.3s 03:50:16] polished cluster 26 sample 1 ok True D 0.3447014099296985 grad 5.798327443184981e-11 min-eig 0.0016842224710551363 (76s)
+[  1458.7s 03:50:16] polished cluster 29 sample 0 ok True D 0.3447014098292276 grad 5.932731649699319e-11 min-eig 0.0016842223083747708 (75s)
+[  1459.2s 03:50:17] polished cluster 21 sample 1 ok True D 0.3415635448952943 grad 1.1338244579328638e-10 min-eig 0.0018749077733684167 (81s)
+[  1459.5s 03:50:17] polished cluster 28 sample 1 ok True D 0.3447014098377695 grad 1.4436959613894906e-10 min-eig 0.001684222455465642 (76s)
+[  1459.9s 03:50:18] polished cluster 22 sample 0 ok True D 0.3415635451600855 grad 1.111835450096077e-10 min-eig 0.0018749078163160888 (81s)
+[  1460.3s 03:50:18] polished cluster 27 sample 1 ok True D 0.34470140979216907 grad 3.9029158377390516e-11 min-eig 0.0016842224864633388 (78s)
+[  1460.7s 03:50:18] polished cluster 28 sample 0 ok True D 0.34470140995937937 grad 5.4152746523095097e-11 min-eig 0.0016842222089096758 (78s)
+[  1460.9s 03:50:19] polished cluster 22 sample 1 ok True D 0.34156354504636866 grad 4.2047351711538283e-11 min-eig 0.0018749077618898124 (82s)
+[  1461.2s 03:50:19] polished cluster 30 sample 0 ok True D 0.34470140989234066 grad 4.5777267393409815e-11 min-eig 0.0016842222654620679 (76s)
+[  1461.7s 03:50:19] polished cluster 23 sample 1 ok True D 0.34156354515297527 grad 7.717938788065482e-11 min-eig 0.0018749076310566627 (81s)
+[  1461.7s 03:50:19] polished cluster 30 sample 1 ok True D 0.34470140968229884 grad 1.1261911715687578e-10 min-eig 0.0016842220405694057 (76s)
+[  1462.4s 03:50:20] polished cluster 29 sample 1 ok True D 0.3447014099215917 grad 5.615998291408353e-11 min-eig 0.0016842224960484 (78s)
+[  1464.0s 03:50:22] polished cluster 19 sample 0 ok True D 0.34174189666921184 grad 1.244948486745813e-05 min-eig -0.0015596794282217406 (157s)
+[  1476.1s 03:50:34] polished cluster 24 sample 1 ok True D 0.3447014099634156 grad 3.686822375170706e-11 min-eig 0.0016842225465136826 (95s)
+[  1525.9s 03:51:24] polished cluster 31 sample 0 ok True D 0.3447014097703285 grad 8.63935104011837e-11 min-eig 0.0016842224633490297 (87s)
+[  1549.6s 03:51:47] polished cluster 31 sample 1 ok True D 0.344701410001293 grad 6.357202785023386e-11 min-eig 0.0016842223872580873 (94s)
+[  1551.7s 03:51:49] polished cluster 32 sample 0 ok True D 0.3447014097758258 grad 1.6182014755949936e-10 min-eig 0.0016842224485593767 (95s)
+[  1552.0s 03:51:50] polished cluster 32 sample 1 ok True D 0.34470140979449904 grad 6.24348628353033e-11 min-eig 0.001684222252614801 (95s)
+[  1552.7s 03:51:50] polished cluster 34 sample 1 ok True D 0.344701410010379 grad 1.9276621878588918e-10 min-eig 0.0016842224532501568 (94s)
+[  1554.2s 03:51:52] polished cluster 35 sample 1 ok True D 0.3447014099992305 grad 7.319617915252374e-11 min-eig 0.0016842223212986944 (96s)
+[  1574.9s 03:52:13] polished cluster 33 sample 0 ok True D 0.34470140995215776 grad 9.22271365180749e-11 min-eig 0.001684222358278866 (118s)
+[  1581.8s 03:52:19] polished cluster 39 sample 0 ok True D 0.3457972929389618 grad 8.286267852430917e-11 min-eig 0.00040881066152846787 (121s)
+[  1583.4s 03:52:21] polished cluster 37 sample 1 ok True D 0.3457972926670448 grad 7.744797685116378e-11 min-eig 0.0004088105455505307 (124s)
+[  1591.9s 03:52:30] polished cluster 42 sample 0 ok True D 0.3457972926115581 grad 1.9325081725835025e-10 min-eig 0.00040881069296236003 (128s)
+[  1598.9s 03:52:36] polished cluster 42 sample 1 ok True D 0.3457972928067158 grad 3.9435840010204615e-11 min-eig 0.00040881059846448165 (123s)
+[  1608.9s 03:52:47] polished cluster 36 sample 0 ok True D 0.34579729271464604 grad 7.740646231629844e-11 min-eig 0.00040881071391658444 (150s)
+[  1613.7s 03:52:51] polished cluster 37 sample 0 ok True D 0.3457972926871405 grad 7.101811955352588e-11 min-eig 0.00040881077170496654 (154s)
+[  1616.7s 03:52:54] polished cluster 39 sample 1 ok True D 0.3457972925657353 grad 7.931567989200028e-11 min-eig 0.00040881059848263434 (156s)
+[  1621.6s 03:52:59] polished cluster 40 sample 1 ok True D 0.34579729281085086 grad 9.82761667184251e-11 min-eig 0.00040881059456805436 (160s)
+[  1621.9s 03:53:00] polished cluster 41 sample 0 ok True D 0.34579729270221393 grad 6.249355893883646e-11 min-eig 0.00040881084443914893 (160s)
+[  1626.1s 03:53:04] polished cluster 41 sample 1 ok True D 0.34579729277638865 grad 1.916049156358915e-10 min-eig 0.0004088105146080772 (164s)
+[  1656.2s 03:53:34] polished cluster 43 sample 0 ok True D 0.3457972927221219 grad 1.904666667440491e-10 min-eig 0.0004088111058152821 (130s)
+[  1686.6s 03:54:04] polished cluster 43 sample 1 ok True D 0.34579729281924976 grad 9.553981564214276e-11 min-eig 0.0004088114513270662 (137s)
+[  1687.8s 03:54:05] polished cluster 45 sample 0 ok True D 0.34579729274685556 grad 5.846891850888603e-11 min-eig 0.000408810714297618 (135s)
+[  1689.9s 03:54:07] polished cluster 45 sample 1 ok True D 0.34579729263048054 grad 9.854011183418887e-11 min-eig 0.00040881078186496417 (136s)
+[  1718.7s 03:54:36] polished cluster 38 sample 0 ok True D 0.3458051932313218 grad 1.0434086618504174e-05 min-eig -0.000303430951318658 (259s)
+[  1719.1s 03:54:37] polished cluster 40 sample 0 ok True D 0.3458026615769382 grad 1.3143463040666756e-05 min-eig -5.4628176255352096e-05 (258s)
+[  1720.1s 03:54:38] polished cluster 44 sample 0 ok True D 0.3457972928808472 grad 2.468100099295434e-10 min-eig 0.00040881192226027095 (168s)
+[  1720.7s 03:54:38] polished cluster 44 sample 1 ok True D 0.34579729275833004 grad 3.9611325504396167e-11 min-eig 0.0004088106904824274 (169s)
+[  1723.6s 03:54:41] polished cluster 38 sample 1 ok True D 0.34580385988402756 grad 1.2963537845873258e-05 min-eig -0.00016119885957208938 (263s)
+[  1745.0s 03:55:03] polished cluster 49 sample 0 ok True D 0.34579729261998665 grad 2.625248039789252e-10 min-eig 0.00040881202596555874 (136s)
+[  1754.9s 03:55:13] polished cluster 47 sample 1 ok True D 0.3457972928178833 grad 6.226258571218057e-11 min-eig 0.00040881026639637123 (172s)
+[  1761.0s 03:55:19] polished cluster 51 sample 0 ok True D 0.3457972927335762 grad 2.963473633155189e-10 min-eig 0.0004088117244386248 (139s)
+[  1762.5s 03:55:20] polished cluster 48 sample 0 ok True D 0.3457972926210766 grad 1.235359254128654e-10 min-eig 0.00040881061176577585 (171s)
+[  1764.9s 03:55:22] polished cluster 51 sample 1 ok True D 0.3457972925533723 grad 1.188905068144619e-10 min-eig 0.0004088105774786511 (139s)
+[  1768.4s 03:55:26] polished cluster 48 sample 1 ok True D 0.345797292607674 grad 6.626556942057604e-11 min-eig 0.0004088105656730667 (170s)
+[  1782.4s 03:55:40] polished cluster 47 sample 0 ok True D 0.3457972926823108 grad 7.614202757882937e-11 min-eig 0.0004088105631083684 (201s)
+[  1785.4s 03:55:43] polished cluster 49 sample 1 ok True D 0.34579729266972614 grad 4.7720508100645986e-11 min-eig 0.0004088104524602081 (172s)
+[  1825.4s 03:56:23] polished cluster 52 sample 0 ok True D 0.34579729280993143 grad 4.887168274236853e-11 min-eig 0.0004088111338333567 (169s)
+[  1828.0s 03:56:26] polished cluster 53 sample 1 ok True D 0.34579729283883504 grad 2.796068584998146e-11 min-eig 0.00040881077168921433 (138s)
+[  1848.4s 03:56:46] polished cluster 46 sample 1 ok True D 0.3458062882931999 grad 3.2964834341341585e-06 min-eig -0.0005072833426304317 (273s)
+[  1859.6s 03:56:57] polished cluster 53 sample 0 ok True D 0.3457972927344719 grad 7.42995821118031e-11 min-eig 0.00040881047064508715 (172s)
+[  1861.5s 03:56:59] polished cluster 52 sample 1 ok True D 0.3457972928727307 grad 6.67355753991572e-11 min-eig 0.00040881068247963353 (175s)
+[  1877.6s 03:57:15] polished cluster 50 sample 0 ok True D 0.34580404280523597 grad 1.2689855166150323e-05 min-eig -0.00017870501019453985 (261s)
+[  1887.2s 03:57:25] polished cluster 55 sample 0 ok True D 0.3457972927523705 grad 9.06011346675506e-11 min-eig 0.0004088104205571792 (167s)
+[  1891.4s 03:57:29] polished cluster 56 sample 0 ok True D 0.34579729261104464 grad 7.50018207262837e-11 min-eig 0.00040881075537309986 (168s)
+[  1892.1s 03:57:30] polished cluster 54 sample 1 ok True D 0.3457972926952953 grad 1.2516860638245308e-10 min-eig 0.0004088112366245807 (173s)
+[  1894.1s 03:57:32] polished cluster 54 sample 0 ok True D 0.3457972927722619 grad 3.4039767532467735e-11 min-eig 0.0004088105377455342 (175s)
+[  1898.6s 03:57:36] polished cluster 50 sample 1 ok True D 0.3458062862690551 grad 3.3940266855761545e-06 min-eig -0.0005065024063589506 (277s)
+[  1900.0s 03:57:38] polished cluster 58 sample 1 ok True D 0.34579729275743276 grad 4.5822633773333343e-11 min-eig 0.00040881055543047685 (135s)
+[  1902.3s 03:57:40] polished cluster 58 sample 0 ok True D 0.3457972926229432 grad 6.718246293481445e-11 min-eig 0.0004088106755132624 (140s)
+[  1911.5s 03:57:49] polished cluster 56 sample 1 ok True D 0.3457972927110634 grad 3.431406200848919e-11 min-eig 0.0004088104944818503 (167s)
+[  1927.6s 03:58:05] polished cluster 55 sample 1 ok True D 0.3457972929300855 grad 7.202781123274993e-11 min-eig 0.0004088106599104683 (207s)
+[  1929.5s 03:58:07] polished cluster 57 sample 0 ok True D 0.3457972926081661 grad 6.337461501762509e-11 min-eig 0.0004088106663335896 (175s)
+[  1930.8s 03:58:08] polished cluster 57 sample 1 ok True D 0.3457972927539265 grad 5.26622738472593e-11 min-eig 0.000408810601545207 (170s)
+[  1953.1s 03:58:31] polished cluster 60 sample 0 ok True D 0.34579729265612313 grad 1.2091440869388403e-10 min-eig 0.0004088109844262077 (168s)
+[  1954.6s 03:58:32] polished cluster 59 sample 1 ok True D 0.3457972927447192 grad 1.0046784931772024e-10 min-eig 0.0004088109723731305 (172s)
+[  1993.1s 03:59:11] polished cluster 62 sample 0 ok True D 0.3457972925829718 grad 2.2467216975741167e-10 min-eig 0.0004088107567668084 (134s)
+[  2001.0s 03:59:19] polished cluster 61 sample 0 ok True D 0.34579729261290526 grad 8.322174373243119e-11 min-eig 0.00040881052202203786 (173s)
+[  2014.0s 03:59:32] polished cluster 61 sample 1 ok True D 0.3457972925330274 grad 8.691849670561247e-11 min-eig 0.00040881050727485744 (166s)
+[  2034.7s 03:59:52] polished cluster 59 sample 0 ok True D 0.34580411472453 grad 1.3024929087862569e-05 min-eig -0.00018570808859752507 (266s)
+[  2034.7s 03:59:52] polished cluster 62 sample 1 ok True D 0.34579729265844583 grad 4.6516129489915237e-11 min-eig 0.00040881069437831083 (173s)
+[  2035.9s 03:59:54] polished cluster 65 sample 1 ok True D 0.3457972926486444 grad 5.418727966333137e-11 min-eig 0.000408810523697382 (137s)
+[  2059.6s 04:00:17] polished cluster 63 sample 1 ok True D 0.3457972926290449 grad 1.4616806376377411e-10 min-eig 0.00040881040170336107 (172s)
+[  2067.7s 04:00:25] polished cluster 66 sample 0 ok True D 0.3457972927732069 grad 3.0684326607355317e-11 min-eig 0.00040881041791988523 (168s)
+[  2069.2s 04:00:27] polished cluster 65 sample 0 ok True D 0.34579729273884663 grad 1.9986972840668749e-10 min-eig 0.00040881048017549725 (175s)
+[  2075.7s 04:00:33] polished cluster 63 sample 0 ok True D 0.34579729282188104 grad 1.0768125280335994e-10 min-eig 0.0004088105485371947 (198s)
+[  2077.7s 04:00:35] polished cluster 66 sample 1 ok True D 0.3457972926680095 grad 7.421046416267174e-11 min-eig 0.000408810802274063 (175s)
+[  2081.8s 04:00:39] polished cluster 67 sample 0 ok True D 0.345797292741158 grad 5.065613206678421e-11 min-eig 0.0004088106266736477 (170s)
+[  2089.9s 04:00:48] polished cluster 60 sample 1 ok True D 0.34580197648685884 grad 1.4198678128584524e-05 min-eig 2.5120613215779664e-06 (265s)
+[  2092.7s 04:00:50] polished cluster 69 sample 1 ok True D 0.34579729249467894 grad 2.363949140604671e-10 min-eig 0.0004088108162354512 (140s)
+[  2096.0s 04:00:54] polished cluster 69 sample 0 ok True D 0.34579729269056725 grad 2.1963545218661729e-10 min-eig 0.0004088104446554308 (165s)
+[  2098.6s 04:00:56] polished cluster 67 sample 1 ok True D 0.3457972927031898 grad 4.670711907517333e-11 min-eig 0.0004088107947838933 (171s)
+[  2156.6s 04:01:54] polished cluster 64 sample 0 ok True D 0.3458039333286408 grad 1.2573560141820178e-05 min-eig -0.0001681960093180735 (265s)
+[  2159.6s 04:01:57] polished cluster 64 sample 1 ok True D 0.3458047060459936 grad 1.0631902767130677e-05 min-eig -0.00024665439006890124 (268s)
+[  2169.5s 04:02:07] polished cluster 71 sample 0 ok True D 0.3457972926589004 grad 1.7229794327389136e-10 min-eig 0.0004088105423194891 (168s)
+[  2195.2s 04:02:33] polished cluster 68 sample 1 ok True D 0.34598579260623885 grad 7.882307220125062e-11 min-eig 1.9179659026793393e-05 (266s)
+[  2206.1s 04:02:44] polished cluster 72 sample 1 ok True D 0.3457972928057257 grad 7.793099499053824e-11 min-eig 0.0004088107994008764 (171s)
+[  2207.7s 04:02:45] polished cluster 72 sample 0 ok True D 0.3457972926740861 grad 1.2108343234312757e-10 min-eig 0.00040881076576082916 (173s)
+[  2209.1s 04:02:47] polished cluster 76 sample 0 ok True D 0.3457972928128247 grad 9.257740667817371e-11 min-eig 0.00040881048153143664 (131s)
+[  2210.7s 04:02:48] polished cluster 71 sample 1 ok True D 0.3457972927447571 grad 8.09539397322867e-11 min-eig 0.000408810644153517 (197s)
+[  2219.5s 04:02:57] polished cluster 77 sample 0 ok True D 0.3457972927401083 grad 4.79540643305576e-11 min-eig 0.00040881057276978663 (130s)
+[  2221.9s 04:02:59] polished cluster 77 sample 1 ok True D 0.34579729278162347 grad 7.887696745756401e-11 min-eig 0.00040881085722702456 (129s)
+[  2223.5s 04:03:01] polished cluster 70 sample 0 ok True D 0.34580583707942436 grad 7.518463191039104e-06 min-eig -0.0003972461627135855 (269s)
+[  2224.4s 04:03:02] polished cluster 75 sample 0 ok True D 0.3457972928343636 grad 1.5841813104378044e-10 min-eig 0.0004088110234443612 (155s)
+[  2227.0s 04:03:05] polished cluster 73 sample 0 ok True D 0.3457972926949292 grad 5.534300968890182e-11 min-eig 0.0004088106226719822 (191s)
+[  2228.6s 04:03:06] polished cluster 75 sample 1 ok True D 0.3457972926863734 grad 4.3826393902879346e-11 min-eig 0.0004088105901820391 (153s)
+[  2235.5s 04:03:13] polished cluster 76 sample 1 ok True D 0.34579729272775067 grad 5.139340775867085e-11 min-eig 0.00040881063529427786 (154s)
+[  2236.6s 04:03:14] polished cluster 73 sample 1 ok True D 0.3457972927447377 grad 9.788295781548717e-11 min-eig 0.00040881055340388523 (177s)
+[  2237.9s 04:03:16] polished cluster 70 sample 1 ok True D 0.3458053321105342 grad 9.597191708565767e-06 min-eig -0.00032125539165064356 (245s)
+[  2249.2s 04:03:27] polished cluster 79 sample 1 ok True D 0.3457972927346093 grad 1.8506503274284825e-10 min-eig 0.0004088106975792865 (90s)
+[  2251.2s 04:03:29] polished cluster 74 sample 0 ok True D 0.34598579258412865 grad 7.223236071773886e-11 min-eig 1.9179803875195092e-05 (184s)
+[  2252.6s 04:03:30] polished cluster 79 sample 0 ok True D 0.34579729268526394 grad 7.197179310858282e-11 min-eig 0.0004088107133938066 (96s)
+[  2253.9s 04:03:31] polished cluster 78 sample 0 ok True D 0.3457972926921967 grad 4.877977188844085e-11 min-eig 0.0004088107827823158 (158s)
+[  2279.3s 04:03:57] polished cluster 78 sample 1 ok True D 0.3458046074219444 grad 1.1684195045562687e-05 min-eig -0.00023597150983312986 (181s)
+[  2415.1s 04:06:13] medium-rule final 1: {'ok': True, 'D_medium': 0.34174189654223625, 'max_abs_grad_medium': 1.2449635204180368e-05}
+[  2416.8s 04:06:14] medium-rule final 2: {'ok': True, 'D_medium': 0.3447014099431054, 'max_abs_grad_medium': 2.107809794760218e-10}
+[  2427.3s 04:06:25] medium-rule final 0: {'ok': True, 'D_medium': 0.34156354508467757, 'max_abs_grad_medium': 6.589380950605683e-11}
+[  2498.0s 04:07:36] medium-rule final 8: {'ok': True, 'D_medium': 0.3458040429140592, 'max_abs_grad_medium': 1.268984938635094e-05}
+[  2505.6s 04:07:43] medium-rule final 6: {'ok': True, 'D_medium': 0.345803859815458, 'max_abs_grad_medium': 1.2963553840261363e-05}
+[  2507.0s 04:07:45] medium-rule final 14: {'ok': True, 'D_medium': 0.3458058371759296, 'max_abs_grad_medium': 7.518467206443433e-06}
+[  2509.8s 04:07:47] medium-rule final 7: {'ok': True, 'D_medium': 0.34580393354584454, 'max_abs_grad_medium': 1.257357253054564e-05}
+[  2512.6s 04:07:50] medium-rule final 3: {'ok': True, 'D_medium': 0.34579729275542326, 'max_abs_grad_medium': 4.541368843480331e-11}
+[  2515.5s 04:07:53] medium-rule final 16: {'ok': True, 'D_medium': 0.3458062882488945, 'max_abs_grad_medium': 3.2964734620415624e-06}
+[  2515.9s 04:07:54] medium-rule final 9: {'ok': True, 'D_medium': 0.34580411485742646, 'max_abs_grad_medium': 1.302502789981945e-05}
+[  2517.3s 04:07:55] medium-rule final 4: {'ok': True, 'D_medium': 0.34580197641175436, 'max_abs_grad_medium': 1.4198664024793473e-05}
+[  2519.0s 04:07:57] medium-rule final 13: {'ok': True, 'D_medium': 0.34580533208643227, 'max_abs_grad_medium': 9.597103359296894e-06}
+[  2521.9s 04:08:00] medium-rule final 10: {'ok': True, 'D_medium': 0.3458046073813879, 'max_abs_grad_medium': 1.1684196005813663e-05}
+[  2522.0s 04:08:00] medium-rule final 11: {'ok': True, 'D_medium': 0.34580470625348714, 'max_abs_grad_medium': 1.0631874682981088e-05}
+[  2523.8s 04:08:01] medium-rule final 12: {'ok': True, 'D_medium': 0.34580519344489613, 'max_abs_grad_medium': 1.0434047742962499e-05}
+[  2524.8s 04:08:02] medium-rule final 5: {'ok': True, 'D_medium': 0.34580266159010786, 'max_abs_grad_medium': 1.3143459491340992e-05}
+[  2527.4s 04:08:05] medium-rule final 15: {'ok': True, 'D_medium': 0.3458062863336697, 'max_abs_grad_medium': 3.3940196589518634e-06}
+[  2535.1s 04:08:13] medium-rule final 17: {'ok': True, 'D_medium': 0.345985792659767, 'max_abs_grad_medium': 7.076076443540691e-11}
+[  2578.4s 04:08:56] fresh eval 2147483648 points x 20 books in 43s
+[  2578.4s 04:08:56] final 0 D_exact 0.3415635449540039 fresh 0.34155294 diff vs C16 -1.145e-13 [-2.403e-13, +1.137e-14] rms-to-C16 0.0000
+[  2578.4s 04:08:56] final 1 D_exact 0.34174189666921184 fresh 0.34173053 diff vs C16 +1.776e-04 [+1.754e-04, +1.798e-04] rms-to-C16 0.1861
+[  2578.4s 04:08:56] final 2 D_exact 0.34470140980033 fresh 0.34469248 diff vs C16 +3.140e-03 [+3.134e-03, +3.145e-03] rms-to-C16 0.6182
+[  2578.4s 04:08:56] final 3 D_exact 0.34579729271464604 fresh 0.34579159 diff vs C16 +4.239e-03 [+4.235e-03, +4.242e-03] rms-to-C16 0.5156
+[  2578.4s 04:08:56] final 4 D_exact 0.34580197648685884 fresh 0.34579319 diff vs C16 +4.240e-03 [+4.236e-03, +4.244e-03] rms-to-C16 0.5212
+[  2578.4s 04:08:56] final 5 D_exact 0.3458026615769382 fresh 0.34579414 diff vs C16 +4.241e-03 [+4.237e-03, +4.245e-03] rms-to-C16 0.5221
+[  2578.4s 04:08:56] final 6 D_exact 0.34580385988402756 fresh 0.34579552 diff vs C16 +4.243e-03 [+4.239e-03, +4.246e-03] rms-to-C16 0.5238
+[  2578.4s 04:08:56] final 7 D_exact 0.3458039333286408 fresh 0.34579539 diff vs C16 +4.242e-03 [+4.239e-03, +4.246e-03] rms-to-C16 0.5240
+[  2578.4s 04:08:56] final 8 D_exact 0.34580404280523597 fresh 0.34579530 diff vs C16 +4.242e-03 [+4.239e-03, +4.246e-03] rms-to-C16 0.5241
+[  2578.4s 04:08:56] final 9 D_exact 0.34580411472453 fresh 0.34579855 diff vs C16 +4.246e-03 [+4.242e-03, +4.249e-03] rms-to-C16 0.5243
+[  2578.4s 04:08:56] final 10 D_exact 0.3458046074219444 fresh 0.34579588 diff vs C16 +4.243e-03 [+4.239e-03, +4.247e-03] rms-to-C16 0.5251
+[  2578.4s 04:08:56] final 11 D_exact 0.3458047060459936 fresh 0.34579598 diff vs C16 +4.243e-03 [+4.239e-03, +4.247e-03] rms-to-C16 0.5253
+[  2578.4s 04:08:56] final 12 D_exact 0.3458051932313218 fresh 0.34579642 diff vs C16 +4.243e-03 [+4.240e-03, +4.247e-03] rms-to-C16 0.5263
+[  2578.4s 04:08:56] final 13 D_exact 0.3458053321105342 fresh 0.34579981 diff vs C16 +4.247e-03 [+4.243e-03, +4.251e-03] rms-to-C16 0.5266
+[  2578.4s 04:08:56] final 14 D_exact 0.34580583707942436 fresh 0.34580033 diff vs C16 +4.247e-03 [+4.244e-03, +4.251e-03] rms-to-C16 0.5280
+[  2578.4s 04:08:56] final 15 D_exact 0.3458062862690551 fresh 0.34579764 diff vs C16 +4.245e-03 [+4.241e-03, +4.249e-03] rms-to-C16 0.5300
+[  2578.4s 04:08:56] final 16 D_exact 0.3458062882931999 fresh 0.34579760 diff vs C16 +4.245e-03 [+4.241e-03, +4.249e-03] rms-to-C16 0.5328
+[  2578.4s 04:08:56] final 17 D_exact 0.34598579260623885 fresh 0.34597908 diff vs C16 +4.426e-03 [+4.422e-03, +4.430e-03] rms-to-C16 0.5304
+wrote results/numerics/numerics_search_gauss.json
+[  2578.9s 04:08:56] done
