@@ -6,7 +6,7 @@ analysis (proofs, validated computation, numerics), and the distortion compariso
 a file in `results/`, from the Pages-Printems grids that `experiments/bounds/fetch_pp_grid.sh` downloads,
 or, for published values of other work, from the cited paper.
 
-All numbering is that of the arXiv build; the TIT build has Appendixes A and B only and cites the
+All numbering is that of the arXiv build, arXiv:2612.26563v1; the TIT build has Appendixes A and B only and cites the
 others from the extended version.
 
 ## Layout
@@ -259,7 +259,7 @@ python experiments/make_paper.py
 ## How to cite
 
 Yutong Gou and Cheng Long, "Sixteen-Point Quantizers of the Standard Gaussian: Symmetric Codes and
-Certified Bounds," 2026 (the arXiv number is added at the release).
+Certified Bounds," arXiv:2612.26563, 2026. https://arxiv.org/abs/2612.26563
 
 ## Sources and licence
 
